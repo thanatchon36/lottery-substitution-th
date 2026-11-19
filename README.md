@@ -1,13 +1,40 @@
-# Where Does the Demand Go? Legal Digital Lottery and Substitution toward Underground and Online Gambling in Thailand
+<p align="center"><a href="paper/main.pdf"><img src="docs/assets/fig_results.png" alt="Exploratory results: draw-cycle profile change, specification curve and the 2020 no-draw period" width="100%"></a></p>
 
-Code, registered design and paper for **Thanatchon Chongmankhong**, *Where Does the Demand Go? Legal Digital Lottery and Substitution toward Underground and Online Gambling in Thailand* (November 2026, design version).
+<p align="center">
+<a href="requirements.txt"><img src="https://img.shields.io/badge/python-3-f5a623?style=flat-square&labelColor=0b1020" alt="Python 3"></a>
+<a href="paper/main.pdf"><img src="https://img.shields.io/badge/paper-PDF-f5a623?style=flat-square&labelColor=0b1020" alt="Paper PDF"></a>
+<a href="PAP.md"><img src="https://img.shields.io/badge/pre--registered-PAP-f5a623?style=flat-square&labelColor=0b1020" alt="Pre-analysis plan"></a>
+<a href="docs/sources.md"><img src="https://img.shields.io/badge/data-Google%20Trends-b0560f?style=flat-square&labelColor=0b1020" alt="Data: Google Trends"></a>
+<a href="#status"><img src="https://img.shields.io/badge/estimates-exploratory-b0560f?style=flat-square&labelColor=0b1020" alt="Estimates: exploratory"></a>
+<a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT%20%2B%20CC%20BY%204.0-ffe8a3?style=flat-square&labelColor=0b1020" alt="License MIT + CC BY 4.0"></a>
+</p>
 
+<p align="center">
+📄 <b><a href="paper/main.pdf">Download the PDF</a></b> ·
+📝 <b><a href="PAP.md">Pre-analysis plan</a></b> ·
+🧪 <b><a href="docs/STAGE1_REPORT.md">Stage 1 report</a></b> ·
+📊 <b><a href="outputs/results/">Results</a></b> ·
+🗂️ <b><a href="DATA_CHECKLIST.md">Data checklist</a></b>
+</p>
+
+**Where does the demand go? Legal digital lottery and substitution toward underground and online gambling in Thailand.**
 In June 2022 Thailand began selling government lottery tickets at their 80-baht face value in the Pao Tang app. The project asks whether this drew demand away from the underground lottery, which settles on the same official draw, or moved players toward foreign numbers games and online gambling. Demand is measured with Thai-language Google searches for six product groups. Effects are identified with four designs:
 
 - **Design A** compares the shape of search within each draw cycle before and after the policy.
 - **Design B** applies synthetic difference-in-differences to national weekly series.
 - **Design C** uses differences in provinces' pre-2022 digital readiness, with a within-province comparison across gambling products.
 - **Design D** treats the 61 days without an official draw in 2020 as a stock-out.
+
+> **Exploratory estimates notice.** The data obtained in round 1 support no confirmatory test: P1 is below the
+> registered power threshold with one Google Trends download, and the provincial data needed for P2 and P3 could
+> not be obtained. Every number in `outputs/results/` and the paper is exploratory.
+
+## Research: *Where Does the Demand Go?*
+
+The working paper by Thanatchon Chongmankhong (November 2026, version 2.0) is in [`paper/`](paper/): a PDF in [`paper/main.pdf`](paper/main.pdf) and its LaTeX source in [`paper/main.tex`](paper/main.tex) (XeLaTeX, arXiv style).
+
+- Tables: [`paper/tables/`](paper/tables/) · Figures: [`paper/figures/`](paper/figures/)
+- Deviations from the plan: [`docs/deviations.md`](docs/deviations.md) · References to verify: [`docs/refs_verify.md`](docs/refs_verify.md)
 
 ## Status
 
@@ -34,7 +61,7 @@ This is version 2.0, a working paper with exploratory estimates.
 | `outputs/mc/` | simulation results |
 | `paper/` | LaTeX source (XeLaTeX, arXiv style), figures, tables, `main.pdf` |
 
-## Reproduce
+## Install and quickstart
 
 ```bash
 pip install -r requirements.txt
@@ -70,3 +97,6 @@ Outcome data are read only through `lotsub.data.load_trends`. That loader expose
 ## AI-use statement
 
 Research design, code, data collection and drafting were carried out with the assistance of Claude (Anthropic). The author is responsible for all content. References were compiled without database access and must be checked before submission (`docs/refs_verify.md`).
+
+## Citation
+See [`CITATION.cff`](CITATION.cff). License: code MIT, paper CC BY 4.0.
