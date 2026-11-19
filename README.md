@@ -1,4 +1,4 @@
-<p align="center"><a href="paper/main.pdf"><img src="docs/assets/fig_results.png" alt="Exploratory results: draw-cycle profile change, specification curve and the 2020 no-draw period" width="100%"></a></p>
+<p align="center"><a href="paper/main.pdf"><img src="docs/assets/banner.png" alt="lottery-substitution-th: daily Google searches for underground-lottery terms in Thailand around the June 2022 Pao Tang launch" width="100%"></a></p>
 
 <p align="center">
 <a href="requirements.txt"><img src="https://img.shields.io/badge/python-3-f5a623?style=flat-square&labelColor=0b1020" alt="Python 3"></a>
@@ -24,6 +24,8 @@ In June 2022 Thailand began selling government lottery tickets at their 80-baht 
 - **Design B** applies synthetic difference-in-differences to national weekly series.
 - **Design C** uses differences in provinces' pre-2022 digital readiness, with a within-province comparison across gambling products.
 - **Design D** treats the 61 days without an official draw in 2020 as a stock-out.
+
+![exploratory results](docs/assets/fig_results.png)
 
 > **Exploratory estimates notice.** The data obtained in round 1 support no confirmatory test: P1 is below the
 > registered power threshold with one Google Trends download, and the provincial data needed for P2 and P3 could
