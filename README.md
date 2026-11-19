@@ -2,19 +2,24 @@
 
 <p align="center">
 <a href="requirements.txt"><img src="https://img.shields.io/badge/python-3-f5a623?style=flat-square&labelColor=0b1020" alt="Python 3"></a>
+<a href="https://thanatchon36.github.io/lottery-substitution-th/paper/"><img src="https://img.shields.io/badge/paper-read%20online-f5a623?style=flat-square&labelColor=0b1020" alt="Paper: read online"></a>
 <a href="paper/main.pdf"><img src="https://img.shields.io/badge/paper-PDF-f5a623?style=flat-square&labelColor=0b1020" alt="Paper PDF"></a>
 <a href="PAP.md"><img src="https://img.shields.io/badge/pre--registered-PAP-f5a623?style=flat-square&labelColor=0b1020" alt="Pre-analysis plan"></a>
 <a href="docs/sources.md"><img src="https://img.shields.io/badge/data-Google%20Trends-b0560f?style=flat-square&labelColor=0b1020" alt="Data: Google Trends"></a>
 <a href="#status"><img src="https://img.shields.io/badge/estimates-exploratory-b0560f?style=flat-square&labelColor=0b1020" alt="Estimates: exploratory"></a>
 <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT%20%2B%20CC%20BY%204.0-ffe8a3?style=flat-square&labelColor=0b1020" alt="License MIT + CC BY 4.0"></a>
+<a href="https://zenodo.org/badge/latestdoi/1463675150"><img src="https://zenodo.org/badge/1463675150.svg" alt="DOI"></a>
+<a href="https://huggingface.co/datasets/thanatchon36/lottery-substitution-th"><img src="https://img.shields.io/badge/%F0%9F%A4%97%20dataset-lottery--substitution--th-f5a623?style=flat-square&labelColor=0b1020" alt="Hugging Face dataset"></a>
 </p>
 
 <p align="center">
+📖 <b><a href="https://thanatchon36.github.io/lottery-substitution-th/paper/">Read the paper online</a></b> ·
 📄 <b><a href="paper/main.pdf">Download the PDF</a></b> ·
 📝 <b><a href="PAP.md">Pre-analysis plan</a></b> ·
 🧪 <b><a href="docs/STAGE1_REPORT.md">Stage 1 report</a></b> ·
 📊 <b><a href="outputs/results/">Results</a></b> ·
-🗂️ <b><a href="DATA_CHECKLIST.md">Data checklist</a></b>
+🗂️ <b><a href="DATA_CHECKLIST.md">Data checklist</a></b> ·
+🤗 <b><a href="https://huggingface.co/datasets/thanatchon36/lottery-substitution-th">Dataset</a></b>
 </p>
 
 **Where does the demand go? Legal digital lottery and substitution toward underground and online gambling in Thailand.**
@@ -33,8 +38,9 @@ In June 2022 Thailand began selling government lottery tickets at their 80-baht 
 
 ## Research: *Where Does the Demand Go?*
 
-The working paper by Thanatchon Chongmankhong (November 2026, version 2.0) is in [`paper/`](paper/): a PDF in [`paper/main.pdf`](paper/main.pdf) and its LaTeX source in [`paper/main.tex`](paper/main.tex) (XeLaTeX, arXiv style).
+The working paper by Thanatchon Chongmankhong (November 2026, version 2.0) is in [`paper/`](paper/): a PDF in [`paper/main.pdf`](paper/main.pdf) and its LaTeX source in [`paper/main.tex`](paper/main.tex) (XeLaTeX, arXiv style). The web reader at <https://thanatchon36.github.io/lottery-substitution-th/paper/> is built from the same source by `python3 scripts/build_web.py` into `docs/paper/`.
 
+- Dataset on Hugging Face: [`thanatchon36/lottery-substitution-th`](https://huggingface.co/datasets/thanatchon36/lottery-substitution-th), with the daily and weekly search series, Stage 1 and Stage 2 outputs, Monte Carlo results and the round-1 raw files. There is no model card: every estimator is re-run from the data
 - Tables: [`paper/tables/`](paper/tables/) · Figures: [`paper/figures/`](paper/figures/)
 - Deviations from the plan: [`docs/deviations.md`](docs/deviations.md) · References to verify: [`docs/refs_verify.md`](docs/refs_verify.md)
 
@@ -101,4 +107,4 @@ Outcome data are read only through `lotsub.data.load_trends`. That loader expose
 Research design, code, data collection and drafting were carried out with the assistance of Claude (Anthropic). The author is responsible for all content. References were compiled without database access and must be checked before submission (`docs/refs_verify.md`).
 
 ## Citation
-See [`CITATION.cff`](CITATION.cff). License: code MIT, paper CC BY 4.0.
+See [`CITATION.cff`](CITATION.cff); each release is archived on Zenodo (DOI badge above). License: code MIT, paper CC BY 4.0.
