@@ -1,0 +1,39 @@
+{
+ "U": {
+  "days": 2482,
+  "cycles": 163,
+  "windows_with_data": 15,
+  "share_zero": 0.038275584206285254
+ },
+ "F": {
+  "days": 2482,
+  "cycles": 163,
+  "windows_with_data": 15,
+  "share_zero": 0.0
+ },
+ "G": {
+  "days": 2482,
+  "cycles": 163,
+  "windows_with_data": 15,
+  "share_zero": 0.0
+ },
+ "R": {
+  "days": 2482,
+  "cycles": 163,
+  "windows_with_data": 15,
+  "share_zero": 0.0
+ },
+ "L": {
+  "days": 2025,
+  "cycles": 133,
+  "windows_with_data": 12,
+  "share_zero": 0.8454320987654321
+ },
+ "P": {
+  "days": 2482,
+  "cycles": 163,
+  "windows_with_data": 15,
+  "share_zero": 0.0
+ },
+ "seconds": 20
+}

@@ -1,0 +1,66 @@
+# Parameters for the pre-data Monte Carlo study and for the designs.
+# None of these values was chosen with outcome data in view: no Google Trends
+# outcome series had been downloaded when this file was written.
+# Stage 1 of the data plan re-calibrates the starred (*) values on pre-2022 data
+# only, and the power analysis is re-run before the post-2022 window is opened.
+
+sample:
+  start: "2015-01-01"
+  end: "2026-10-31"
+  first_digital_draw: "2022-06-16"   # first draw with digital-lottery sales [verify: GLO notice]
+  monthly_event: "2022-06"            # month of first digital sales [verify]
+
+trends:
+  window_length_days: 240     # daily data are available for windows up to 269 days
+  window_step_days: 180       # 60-day overlap > longest regular draw cycle (18 days)
+
+design_a:
+  event_window: [-7, 2]       # k-dummies; days with k <= -8 are the reference
+  primary_window: [-3, 0]     # P1 averages Post x k over these days
+  baseline_profile:           # log-multiplier of latent volume by k (*)
+    strong: {-7: 0.05, -6: 0.08, -5: 0.12, -4: 0.18, -3: 0.30, -2: 0.50, -1: 0.80, 0: 1.10, 1: 0.35, 2: 0.10}
+    weak:   {-7: 0.02, -6: 0.04, -5: 0.06, -4: 0.09, -3: 0.15, -2: 0.25, -1: 0.40, 0: 0.55, 1: 0.18, 2: 0.05}
+  dow_effect: [0.0, 0.02, 0.03, 0.02, 0.0, -0.05, -0.08]   # Mon..Sun (*)
+  ar1: {rho: 0.6, sd: 0.12}                                 # (*)
+  random_walk_sd: 0.005                                     # (*)
+  measurement_breaks: {"2016-01-01": 0.30, "2022-01-01": -0.25}
+  n_eff_grid: [5, 25, 100, 400]                                # expected sampled searches per baseline day (*)
+  effect_grid: [0.0, 0.05, 0.10, 0.15, 0.20, 0.30]          # proportional fall in the pre-draw spike
+  drift_per_year: 0.04                                      # profile amplitude growth under the drift scenario
+  reps: 300
+  ri_reps: 150
+  ri_placebo_first: "2016-07-01"
+  ri_placebo_last: "2021-01-01"
+  ri_placebo_step_days: 61
+
+design_c:
+  provinces: 77
+  months: ["2015-01", "2026-10"]
+  event_bin_months: 6
+  pooled_post_bins: [0, 3]          # P2 averages bins 0..3 (24 months)
+  pop_lognormal: {median: 0.70, sigma: 0.65, bangkok: 5.5}   # millions (*)
+  exposure_pop_corr: 0.6            # (*)
+  n_eff_median: 60                  # sampled searches per month, median province, comparator group (*)
+  lottery_share: 0.35               # baseline U+F share of the U+F+comparator total (*)
+  noise_sd: 0.10                    # (*)
+  digital_trend: 0.030              # per year, per SD of exposure, common to both groups (scenario S1)
+  lottery_specific_trend: 0.015     # per year, per SD of exposure, lottery groups only (scenario S2)
+  effect_grid: [0.0, 0.05, 0.10, 0.15, 0.20]
+  coverage_rule: 0.70               # keep provinces with >= 70% non-zero pre-2022 months
+  reps: 150
+
+design_b:
+  weeks: 615
+  T0_week: 390
+  donors_foreign: 8
+  donors_thai: 8
+  break_week: 364                   # Thai-only measurement break, 22 weeks before treatment
+  break_size_mean: -0.20
+  break_size_sd: 0.10
+  effect_grid: [0.0, -0.10]
+  reps: 150
+
+decision:
+  power_threshold: 0.60       # designs below this power at a 15% effect become exploratory
+  reference_effect: 0.15
+  alpha: 0.05

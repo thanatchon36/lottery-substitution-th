@@ -1,0 +1,5 @@
+Stage 1 addendum lock
+date: 2026-11-17 (UTC)
+file: PAP_addendum_stage1.md
+post-2021 Trends values read before lock: none
+sha256: f3d3e5eb7154f8b89c2f4a0370f82f8f1a2dba6de55f519312ee8a1b9d1482d5

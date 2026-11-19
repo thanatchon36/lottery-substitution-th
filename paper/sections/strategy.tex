@@ -1,0 +1,69 @@
+\section{Empirical strategy}\label{sec:strategy}
+
+The policy started on one date for the whole country, so there is no untreated group. The strategy is to combine designs whose identifying assumptions differ, so that a confounder that biases one is unlikely to bias the others in the same direction. \Cref{tab:designs} summarises them.
+
+\subsection{Design A: the shape of the draw cycle}
+
+For product group $j$, let $S_{jd}$ be the search index on day $d$, $i(d)$ the draw cycle to which day $d$ belongs, $D_i$ the draw date, and $k(d) = d - D_{i(d)}$ the event time. A day belongs to the cycle of the next draw unless it falls within two days after a draw. I estimate by Poisson pseudo-maximum likelihood \citep{santossilva2006}
+\begin{equation}\label{eq:designA}
+\E[S_{jd}] = \exp\Bigl(\mu_{j,i(d)} + \lambda_{j,\mathrm{dow}(d)} + \sum_{k=-7}^{2} \mathbf{1}[k(d)=k]\bigl(\beta_{jk} + \phi_{jk}\,t_{i(d)} + \theta_{jk}\,\Post_{i(d)}\bigr)\Bigr),
+\end{equation}
+where $\mu_{j,i}$ is a draw-cycle fixed effect, $\lambda_{j,\cdot}$ are day-of-week effects, $\beta_{jk}$ is the cycle profile relative to days with $k\le -8$, $\phi_{jk}$ lets the profile trend linearly in calendar time $t_i$ (years from June 2022), and $\theta_{jk}$ is the change in the profile in cycles whose draw is on or after 16 June 2022, the first draw with digital tickets. The cycle fixed effects are concentrated out exactly \citep{hausman1984}, so the estimator uses only variation within cycles.
+
+The primary statistic is the average of $\theta_{Uk}$ over the four days up to and including the draw,
+\begin{equation}
+P1 = \tfrac{1}{4}\textstyle\sum_{k=-3}^{0} \theta_{Uk}.
+\end{equation}
+By \cref{prop:shape}, $P1<0$ if the digital lottery reduced underground-lottery buying more than it reduced other search for the underground lottery. The trend terms $\phi_{jk}$ protect against the main threat to the design: a cycle profile that changes slowly for reasons unrelated to the policy, for instance because buying moved online over the decade and online buyers search closer to the draw. With $\phi_{jk}$ in the model, $\theta_{jk}$ measures a break in the profile relative to its trend. \Cref{sec:simulation} shows that without them the test over-rejects under modest drift.
+
+Three features of the calendar help. The 1st of the month coincides with payday for many workers, but \nIrregularCycles{} cycles end on another day, and the robustness checks add day-of-month effects identified from them. The two Google data-collection changes shift levels and are absorbed by the cycle effects. The dose version replaces $\Post_i$ with the digital quota for draw $i$, scaled to its maximum, to test prediction P2.
+
+Inference clusters by calendar quarter, which allows for correlation across neighbouring cycles, and uses a $t$ distribution with $G-1$ degrees of freedom. A randomisation $p$-value compares $P1$ with the same statistic estimated at placebo start dates every two months between July 2016 and January 2021, using pre-policy data only.
+
+\subsection{Design B: national series and a synthetic comparison}
+
+Design B asks whether the national level of searches for $U$, $F$ and $G$ moved after June 2022 relative to a weighted comparison of series that the policy should not affect. I use synthetic difference-in-differences \citep{arkhangelsky2021}, which chooses unit weights to match the treated series' pre-period path and time weights to match the comparison units' post-period level, on weekly log search indices. Candidate donors are Thai placebo and digital-control series and the gambling and lottery categories of eight neighbouring countries. Two features of the setting shape the choice of pool. Foreign series are not affected by Thai events, such as the pandemic waves and the 2022 football World Cup, that move Thai gambling search; Thai series are. And Google's data-collection change at the start of 2022, five months before the policy, may have shifted Thai series by different amounts. \Cref{sec:simulation} compares pools under such a break, and the registered pool is the Thai one. Inference uses the placebo method of \citet{arkhangelsky2021} for a single treated unit, and event-time estimates are reported to show whether any change coincides with the policy, with quota increases, or with neither. The interrupted time series on the treated series alone is reported for completeness only.
+
+\subsection{Design C: exposure across provinces}
+
+Design C compares provinces that differed in digital readiness before 2022 and, within each province, compares illegal lottery products with other online gambling. For province $p$ and month $t$, let $Y^{UF}_{pt}$, $Y^{G}_{pt}$ and $Y^{C}_{pt}$ be the indices from one request. The primary specification is a binomial generalised linear model for the share of illegal lottery products,
+\begin{equation}\label{eq:designC}
+\E\!\left[\frac{Y^{UF}_{pt}}{Y^{UF}_{pt}+Y^{G}_{pt}}\right] = \Lambda\Bigl(\alpha_p + \delta_t + \sum_{b\neq -1} \theta_b\, E_p\, \mathbf{1}[b(t)=b]\Bigr),
+\end{equation}
+with weights $Y^{UF}_{pt}+Y^{G}_{pt}$, where $\Lambda$ is the logistic function, $E_p$ is standardised digital readiness, and $b(t)$ indexes six-month bins of event time with bin $-1$ (December 2021 to May 2022) as reference. \Cref{eq:designC} is the Poisson model for the two series with province-by-month fixed effects, written in its conditional form: anything that scales both series in a province-month, including Google's normalisation and the general level of online activity, cancels. The province and month effects absorb remaining differences in levels and common shocks. The primary statistic $P2$ is the average of $\theta_b$ over bins 0 to 3, June 2022 to May 2024, and measures the change in $\ln(U{+}F)/G$ per standard deviation of readiness, as in \cref{eq:ratios}. $P3$ is the same statistic for the share $G/(G+C)$ and tests the gateway channel. Their sum is the effect on illegal lottery products relative to the digital control.
+
+The identifying assumption is that, absent the policy, the ratio of illegal lottery to other gambling would have evolved alike in provinces with high and low readiness. It allows online activity in general, and online gambling in general, to grow faster in more digital provinces. It fails if illegal lottery products in particular were moving online faster in those provinces before 2022. The event-study coefficients for pre-policy bins show whether they were, and relative-magnitude bounds \citep{rambachan2023} show how large a violation, measured against the largest pre-period change, would overturn the result. Standard errors cluster by province; a wild score bootstrap \citep{kline2012} with Webb weights is reported alongside. Provinces enter if both series in a comparison are non-zero in at least 70\% of pre-2022 months, and the estimates are repeated with all provinces and with readiness terciles in place of the continuous measure \citep{callaway2024}.
+
+\subsection{Design D: the 2020 draw gap}
+
+Between 16 March and 16 May 2020 there was no official draw, so neither the legal lottery nor the underground lottery could operate. For daily search for each group $j$,
+\begin{equation}\label{eq:designD}
+\E[S_{jd}] = \exp\Bigl(\mu_{j,w(d)} + \lambda_{j,\mathrm{dow}(d)} + \rho_j\,\mathrm{Gap}_d + \kappa_j\,\mathrm{Stringency}_d\Bigr),
+\end{equation}
+with window fixed effects $\mu_{j,w}$, estimated on a window around the gap. Prediction P5 is $\rho_U<0$ and $\rho_F>\rho_G$. Because the gap coincided with the strictest lockdown of the pandemic, stringency enters as a control and, more importantly, $G$, which lockdown also pushed up, serves as the comparison for $F$. If the foreign games were suspended for part of the same period, the overlapping and non-overlapping days form a small matrix of stock-outs from which diversion ratios between products can be read \citep{conlon2013}. The design has few independent events and is secondary.
+
+\subsection{Design E: the three-digit product (conditional)}
+
+If the GLO's proposed three-digit product, N3, has launched with at least six months of data by the time the outcome window is opened, Designs A to C are repeated with its launch in place of the digital lottery's. Because a three-digit official product is closer to the underground lottery's two- and three-digit bets than a six-digit ticket is, the framework predicts a larger within-nest effect. If the condition is not met, N3 is discussed but not estimated.
+
+\begin{table}[t]
+\centering
+\caption{Designs, identifying variation and main threats}
+\label{tab:designs}
+\small
+\begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}p{1.9cm}>{\raggedright\arraybackslash}p{3.0cm}>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}p{3.6cm}@{}}
+\toprule
+Design & Variation & Identifying assumption & Main threat and response \\
+\midrule
+A: cycle shape & Timing of search within each draw cycle, before and after June 2022 & No break in the cycle profile at June 2022 other than the policy, given a linear trend in the profile & Drifting profile (trend terms); payday (irregular draws); attenuation if non-buying search also falls (lower bound) \\
+B: synthetic & National weekly series against a weighted donor pool & The weighted donors track the counterfactual path & Thai-only measurement break in 2022 (donor pool chosen by simulation); few placebo units \\
+C: exposure & Pre-2022 digital readiness across 77 provinces; within-province comparison across products & Ratio of illegal lottery to other gambling would have evolved alike across readiness & Lottery-specific online shift in digital provinces (pre-trends, honest bounds); readiness correlated with income \\
+D: draw gap & 61 days without an official draw in 2020 & Lockdown moved $F$ and $G$ alike & Lockdown, few events (secondary) \\
+E: N3 & Launch of a three-digit product & As A--C & Conditional on launch and data \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\subsection{Multiple testing and staging}
+
+The three primary statistics $P1$, $P2$ and $P3$ form one family, and their $p$-values are adjusted by Holm's method \citep{holm1979}. Everything else is secondary and reported without adjustment but labelled as such. The data are opened in two stages. In Stage 1 the loader exposes only dates before 2022; the validation scorecard is run, the simulation parameters are recalibrated to the observed noise and volume, power is recomputed, and the keyword lists are frozen. The results are appended to the plan with their own hash. Stage 2 opens the full sample and runs the registered specifications. A specification curve \citep{simonsohn2020} over index construction, sample start, exposure measure and province coverage rule is reported for every primary statistic.

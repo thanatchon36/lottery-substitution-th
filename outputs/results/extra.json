@@ -1,0 +1,13 @@
+{
+ "h5": {
+  "F_minus_G": -0.5625136754009207,
+  "se_approx": 0.1291610263879782,
+  "p_approx": 1.3298508159418003e-05
+ },
+ "first_stage_weekly": {
+  "L_mean_pre": 0.15384615384615385,
+  "L_mean_post": 0.34615384615384615,
+  "request_span": "2018-12-30 to 2023-12-24"
+ },
+ "mde_note": "see outputs/stage1"
+}

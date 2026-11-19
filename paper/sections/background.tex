@@ -1,0 +1,41 @@
+\section{The Thai lottery market and the digital lottery}\label{sec:background}
+
+\subsection{The government lottery}
+
+The Government Lottery Office, a state enterprise under the Ministry of Finance, sells six-digit tickets with a face value of 80 baht. Prizes include a first prize, its two neighbouring numbers, matches on the last two digits, and, since September 2015, matches on the first three and the last three digits. Tickets are distributed in bulk to quota holders and pass through wholesalers and street vendors before they reach players. At each step the price can rise, and for most of the period studied tickets sold on the street above their face value, often by a wide margin and more so for numbers that players consider lucky. Enforcing the 80-baht price was a recurring and largely unsuccessful policy objective in the decade before 2022.
+
+Draws are held on the 1st and 16th of each month, with exceptions for public holidays. \Cref{fig:calendar} shows the calendar for 2015--2026, which I reconstruct from the dated files of a public archive of results and cross-check against official notices.\footnote{Only the draw dates are used; results are not. The archive is the \texttt{thai-lotto-archive} repository on GitHub. The irregular dates are listed for confirmation against GLO notices in prompt 2 of the replication package.} Of the \nDraws{} draws in this period, \nIrregularDraws{} fell on a day other than the 1st or 16th: the year-end draw on 30 December (and from 2025 on 2 January), the mid-January draw on the 17th, the May draw on the 2nd, and a handful of shifts for religious holidays. Intervals between consecutive draws range from \gapMin{} to \gapMax{} days in normal times. The exception is spring 2020: there was no draw between 16 March and 16 May, a gap of 61 days during the first wave of COVID-19.
+
+These irregularities matter for identification. The 1st of the month is close to payday for many workers, so a design that compared the days before the 1st with other days could confuse a draw effect with a payday effect. Draws that fall on other days, and intervals that vary from 12 to 18 days, separate the two. The 2020 gap removes the official draw, and with it the underground lottery that settles on it, for two months.
+
+\subsection{Illegal substitutes}
+
+The underground lottery (\thw{หวยใต้ดิน}) pays out on the last two or three digits of the official result. Compared with an official ticket, it lets players choose their numbers, bet any amount, buy on credit from a local agent, and receive higher payouts per baht on the two- and three-digit outcomes. It requires no ticket and therefore no resale chain. Bets are collected by agents and, increasingly, through messaging apps and websites. It is illegal under the Gambling Act of 1935, as are the other products below.
+
+A second group of products offers numbers games settled on other events: the Lao and Hanoi lotteries (\thw{หวยลาว}, \thw{หวยฮานอย}), Malaysian four-digit games, games settled on stock indices (\thw{หวยหุ้น}), and high-frequency games settled every few minutes (\thw{หวยยี่กี}). These are sold almost entirely online and have draws on days when there is no Thai draw. A third group consists of online casino games and slots (\thw{สล็อต}, \thw{บาคาร่า}) and football betting (\thw{แทงบอล}).
+
+\subsection{The digital lottery}
+
+From June 2022 the GLO sold part of each draw's tickets at 80 baht through the Pao Tang application operated by Krungthai Bank, with a quota per draw that was raised in subsequent years. The digital channel removed the resale markup for the tickets it carried and let players buy without visiting a vendor, but it rationed: tickets were offered in limited numbers and could sell out. The same application had been used to deliver the government's Half-half co-payment scheme from 2020, so its user base, and familiarity with paying through a phone, varied across provinces before the lottery appeared in it. \Cref{fig:timeline} places the policy among the other events that move search for gambling: the pandemic, the draw suspension, and major football tournaments.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\textwidth]{figures/fig_calendar.pdf}
+\caption{The government lottery draw calendar, 2015--2026}
+\label{fig:calendar}
+\par\smallskip
+\begin{minipage}{0.97\textwidth}\footnotesize
+\textit{Notes:} Panel (a): number of days between consecutive draws; the 61-day interval ending on 16 May 2020 is shown separately. Panel (b): each dot is a draw, placed by day of the year; filled orange dots are draws held on a day other than the 1st or 16th. The calendar is reconstructed from the file names of a public archive of results and covers \nDraws{} draws from January 2015 to November 2026.
+\end{minipage}
+\end{figure}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\textwidth]{figures/fig_timeline.pdf}
+\caption{Events that move gambling search, 2015--2026}
+\label{fig:timeline}
+\par\smallskip
+\begin{minipage}{0.97\textwidth}\footnotesize
+\textit{Notes:} Panel (a): filled markers are dates read from data or fixed public calendars; open markers are dates being confirmed against official sources (\cref{tab:events}). Digital quota increases and the three-digit N3 product are not shown because their dates are still being confirmed. Panel (b): stringency index of the Oxford COVID-19 Government Response Tracker for Thailand \citep{hale2021}; the dashed line marks the first draw with digital tickets.
+\end{minipage}
+\end{figure}

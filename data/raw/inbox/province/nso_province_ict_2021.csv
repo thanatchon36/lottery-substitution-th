@@ -1,0 +1,463 @@
+province_th,province_en,iso_code,year,variable,value,unit,source_url
+กรุงเทพมหานคร,Bangkok,TH-10,2021,households_mobile_phone_have,2921.18,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+กรุงเทพมหานคร,Bangkok,TH-10,2021,households_mobile_phone_none,33.77,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+กรุงเทพมหานคร,Bangkok,TH-10,2021,households_computer_have,1216.05,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+กรุงเทพมหานคร,Bangkok,TH-10,2021,households_computer_none,1738.90,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+กรุงเทพมหานคร,Bangkok,TH-10,2021,households_internet_connected,2805.08,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+กรุงเทพมหานคร,Bangkok,TH-10,2021,households_internet_not_connected,149.87,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+สมุทรปราการ,Samut Prakan,TH-11,2021,households_mobile_phone_have,755.27,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+สมุทรปราการ,Samut Prakan,TH-11,2021,households_mobile_phone_none,17.24,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+สมุทรปราการ,Samut Prakan,TH-11,2021,households_computer_have,287.98,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+สมุทรปราการ,Samut Prakan,TH-11,2021,households_computer_none,484.53,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+สมุทรปราการ,Samut Prakan,TH-11,2021,households_internet_connected,736.98,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+สมุทรปราการ,Samut Prakan,TH-11,2021,households_internet_not_connected,35.53,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+นนทบุรี,Nonthaburi,TH-12,2021,households_mobile_phone_have,581.51,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+นนทบุรี,Nonthaburi,TH-12,2021,households_mobile_phone_none,4.01,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+นนทบุรี,Nonthaburi,TH-12,2021,households_computer_have,294.27,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+นนทบุรี,Nonthaburi,TH-12,2021,households_computer_none,291.25,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+นนทบุรี,Nonthaburi,TH-12,2021,households_internet_connected,558.22,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+นนทบุรี,Nonthaburi,TH-12,2021,households_internet_not_connected,27.30,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+ปทุมธานี,Pathum Thani,TH-13,2021,households_mobile_phone_have,538.27,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+ปทุมธานี,Pathum Thani,TH-13,2021,households_mobile_phone_none,6.02,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+ปทุมธานี,Pathum Thani,TH-13,2021,households_computer_have,214.19,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+ปทุมธานี,Pathum Thani,TH-13,2021,households_computer_none,330.10,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+ปทุมธานี,Pathum Thani,TH-13,2021,households_internet_connected,518.27,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+ปทุมธานี,Pathum Thani,TH-13,2021,households_internet_not_connected,26.01,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+พระนครศรีอยุธยา,Phra Nakhon Si Ayutthaya,TH-14,2021,households_mobile_phone_have,266.29,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+พระนครศรีอยุธยา,Phra Nakhon Si Ayutthaya,TH-14,2021,households_mobile_phone_none,6.19,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+พระนครศรีอยุธยา,Phra Nakhon Si Ayutthaya,TH-14,2021,households_computer_have,75.19,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+พระนครศรีอยุธยา,Phra Nakhon Si Ayutthaya,TH-14,2021,households_computer_none,197.28,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+พระนครศรีอยุธยา,Phra Nakhon Si Ayutthaya,TH-14,2021,households_internet_connected,245.63,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+พระนครศรีอยุธยา,Phra Nakhon Si Ayutthaya,TH-14,2021,households_internet_not_connected,26.85,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+อ่างทอง,Ang Thong,TH-15,2021,households_mobile_phone_have,83.46,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+อ่างทอง,Ang Thong,TH-15,2021,households_mobile_phone_none,3.33,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+อ่างทอง,Ang Thong,TH-15,2021,households_computer_have,20.66,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+อ่างทอง,Ang Thong,TH-15,2021,households_computer_none,66.13,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+อ่างทอง,Ang Thong,TH-15,2021,households_internet_connected,71.16,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+อ่างทอง,Ang Thong,TH-15,2021,households_internet_not_connected,15.63,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+ลพบุรี,Lop Buri,TH-16,2021,households_mobile_phone_have,256.40,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+ลพบุรี,Lop Buri,TH-16,2021,households_mobile_phone_none,6.40,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+ลพบุรี,Lop Buri,TH-16,2021,households_computer_have,61.11,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+ลพบุรี,Lop Buri,TH-16,2021,households_computer_none,201.69,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+ลพบุรี,Lop Buri,TH-16,2021,households_internet_connected,234.92,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+ลพบุรี,Lop Buri,TH-16,2021,households_internet_not_connected,27.89,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+สิงห์บุรี,Sing Buri,TH-17,2021,households_mobile_phone_have,65.64,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+สิงห์บุรี,Sing Buri,TH-17,2021,households_mobile_phone_none,3.03,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+สิงห์บุรี,Sing Buri,TH-17,2021,households_computer_have,19.24,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+สิงห์บุรี,Sing Buri,TH-17,2021,households_computer_none,49.43,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+สิงห์บุรี,Sing Buri,TH-17,2021,households_internet_connected,56.13,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+สิงห์บุรี,Sing Buri,TH-17,2021,households_internet_not_connected,12.54,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+ชัยนาท,Chai Nat,TH-18,2021,households_mobile_phone_have,102.96,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+ชัยนาท,Chai Nat,TH-18,2021,households_mobile_phone_none,5.32,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+ชัยนาท,Chai Nat,TH-18,2021,households_computer_have,24.16,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+ชัยนาท,Chai Nat,TH-18,2021,households_computer_none,84.12,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+ชัยนาท,Chai Nat,TH-18,2021,households_internet_connected,89.00,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+ชัยนาท,Chai Nat,TH-18,2021,households_internet_not_connected,19.29,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+สระบุรี,Saraburi,TH-19,2021,households_mobile_phone_have,224.68,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+สระบุรี,Saraburi,TH-19,2021,households_mobile_phone_none,6.93,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+สระบุรี,Saraburi,TH-19,2021,households_computer_have,77.43,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+สระบุรี,Saraburi,TH-19,2021,households_computer_none,154.18,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+สระบุรี,Saraburi,TH-19,2021,households_internet_connected,208.85,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+สระบุรี,Saraburi,TH-19,2021,households_internet_not_connected,22.75,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+ชลบุรี,Chon Buri,TH-20,2021,households_mobile_phone_have,614.00,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+ชลบุรี,Chon Buri,TH-20,2021,households_mobile_phone_none,3.53,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+ชลบุรี,Chon Buri,TH-20,2021,households_computer_have,160.13,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+ชลบุรี,Chon Buri,TH-20,2021,households_computer_none,457.40,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+ชลบุรี,Chon Buri,TH-20,2021,households_internet_connected,594.46,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+ชลบุรี,Chon Buri,TH-20,2021,households_internet_not_connected,23.07,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+ระยอง,Rayong,TH-21,2021,households_mobile_phone_have,363.13,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+ระยอง,Rayong,TH-21,2021,households_mobile_phone_none,5.43,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+ระยอง,Rayong,TH-21,2021,households_computer_have,98.87,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+ระยอง,Rayong,TH-21,2021,households_computer_none,269.69,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+ระยอง,Rayong,TH-21,2021,households_internet_connected,347.48,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+ระยอง,Rayong,TH-21,2021,households_internet_not_connected,21.08,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+จันทบุรี,Chanthaburi,TH-22,2021,households_mobile_phone_have,185.70,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+จันทบุรี,Chanthaburi,TH-22,2021,households_mobile_phone_none,4.22,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+จันทบุรี,Chanthaburi,TH-22,2021,households_computer_have,45.33,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+จันทบุรี,Chanthaburi,TH-22,2021,households_computer_none,144.58,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+จันทบุรี,Chanthaburi,TH-22,2021,households_internet_connected,165.13,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+จันทบุรี,Chanthaburi,TH-22,2021,households_internet_not_connected,24.78,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+ตราด,Trat,TH-23,2021,households_mobile_phone_have,100.87,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+ตราด,Trat,TH-23,2021,households_mobile_phone_none,2.15,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+ตราด,Trat,TH-23,2021,households_computer_have,19.14,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+ตราด,Trat,TH-23,2021,households_computer_none,83.88,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+ตราด,Trat,TH-23,2021,households_internet_connected,91.61,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+ตราด,Trat,TH-23,2021,households_internet_not_connected,11.42,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+ฉะเชิงเทรา,Chachoengsao,TH-24,2021,households_mobile_phone_have,286.83,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+ฉะเชิงเทรา,Chachoengsao,TH-24,2021,households_mobile_phone_none,9.08,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+ฉะเชิงเทรา,Chachoengsao,TH-24,2021,households_computer_have,53.43,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+ฉะเชิงเทรา,Chachoengsao,TH-24,2021,households_computer_none,242.48,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+ฉะเชิงเทรา,Chachoengsao,TH-24,2021,households_internet_connected,252.73,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+ฉะเชิงเทรา,Chachoengsao,TH-24,2021,households_internet_not_connected,43.18,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+ปราจีนบุรี,Prachin Buri,TH-25,2021,households_mobile_phone_have,222.86,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+ปราจีนบุรี,Prachin Buri,TH-25,2021,households_mobile_phone_none,3.34,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+ปราจีนบุรี,Prachin Buri,TH-25,2021,households_computer_have,37.79,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+ปราจีนบุรี,Prachin Buri,TH-25,2021,households_computer_none,188.41,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+ปราจีนบุรี,Prachin Buri,TH-25,2021,households_internet_connected,206.08,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+ปราจีนบุรี,Prachin Buri,TH-25,2021,households_internet_not_connected,20.13,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+นครนายก,Nakhon Nayok,TH-26,2021,households_mobile_phone_have,99.25,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+นครนายก,Nakhon Nayok,TH-26,2021,households_mobile_phone_none,3.76,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+นครนายก,Nakhon Nayok,TH-26,2021,households_computer_have,27.29,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+นครนายก,Nakhon Nayok,TH-26,2021,households_computer_none,75.72,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+นครนายก,Nakhon Nayok,TH-26,2021,households_internet_connected,87.51,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+นครนายก,Nakhon Nayok,TH-26,2021,households_internet_not_connected,15.50,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+สระแก้ว,Sa Kaeo,TH-27,2021,households_mobile_phone_have,204.25,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+สระแก้ว,Sa Kaeo,TH-27,2021,households_mobile_phone_none,9.87,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+สระแก้ว,Sa Kaeo,TH-27,2021,households_computer_have,38.73,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+สระแก้ว,Sa Kaeo,TH-27,2021,households_computer_none,175.40,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+สระแก้ว,Sa Kaeo,TH-27,2021,households_internet_connected,190.09,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+สระแก้ว,Sa Kaeo,TH-27,2021,households_internet_not_connected,24.03,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+ราชบุรี,Ratchaburi,TH-70,2021,households_mobile_phone_have,246.73,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+ราชบุรี,Ratchaburi,TH-70,2021,households_mobile_phone_none,7.66,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+ราชบุรี,Ratchaburi,TH-70,2021,households_computer_have,68.92,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+ราชบุรี,Ratchaburi,TH-70,2021,households_computer_none,185.47,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+ราชบุรี,Ratchaburi,TH-70,2021,households_internet_connected,230.39,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+ราชบุรี,Ratchaburi,TH-70,2021,households_internet_not_connected,24.00,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+กาญจนบุรี,Kanchanaburi,TH-71,2021,households_mobile_phone_have,232.74,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+กาญจนบุรี,Kanchanaburi,TH-71,2021,households_mobile_phone_none,14.85,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+กาญจนบุรี,Kanchanaburi,TH-71,2021,households_computer_have,53.39,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+กาญจนบุรี,Kanchanaburi,TH-71,2021,households_computer_none,194.20,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+กาญจนบุรี,Kanchanaburi,TH-71,2021,households_internet_connected,217.30,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+กาญจนบุรี,Kanchanaburi,TH-71,2021,households_internet_not_connected,30.29,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+สุพรรณบุรี,Suphan Buri,TH-72,2021,households_mobile_phone_have,270.07,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+สุพรรณบุรี,Suphan Buri,TH-72,2021,households_mobile_phone_none,18.00,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+สุพรรณบุรี,Suphan Buri,TH-72,2021,households_computer_have,42.48,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+สุพรรณบุรี,Suphan Buri,TH-72,2021,households_computer_none,245.59,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+สุพรรณบุรี,Suphan Buri,TH-72,2021,households_internet_connected,211.52,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+สุพรรณบุรี,Suphan Buri,TH-72,2021,households_internet_not_connected,76.54,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+นครปฐม,Nakhon Pathom,TH-73,2021,households_mobile_phone_have,379.77,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+นครปฐม,Nakhon Pathom,TH-73,2021,households_mobile_phone_none,6.07,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+นครปฐม,Nakhon Pathom,TH-73,2021,households_computer_have,119.97,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+นครปฐม,Nakhon Pathom,TH-73,2021,households_computer_none,265.88,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+นครปฐม,Nakhon Pathom,TH-73,2021,households_internet_connected,364.42,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+นครปฐม,Nakhon Pathom,TH-73,2021,households_internet_not_connected,21.43,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+สมุทรสาคร,Samut Sakhon,TH-74,2021,households_mobile_phone_have,371.74,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+สมุทรสาคร,Samut Sakhon,TH-74,2021,households_mobile_phone_none,2.91,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+สมุทรสาคร,Samut Sakhon,TH-74,2021,households_computer_have,90.91,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+สมุทรสาคร,Samut Sakhon,TH-74,2021,households_computer_none,283.73,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+สมุทรสาคร,Samut Sakhon,TH-74,2021,households_internet_connected,356.50,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+สมุทรสาคร,Samut Sakhon,TH-74,2021,households_internet_not_connected,18.15,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+สมุทรสงคราม,Samut Songkhram,TH-75,2021,households_mobile_phone_have,61.85,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+สมุทรสงคราม,Samut Songkhram,TH-75,2021,households_mobile_phone_none,1.67,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+สมุทรสงคราม,Samut Songkhram,TH-75,2021,households_computer_have,14.97,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+สมุทรสงคราม,Samut Songkhram,TH-75,2021,households_computer_none,48.54,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+สมุทรสงคราม,Samut Songkhram,TH-75,2021,households_internet_connected,54.72,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+สมุทรสงคราม,Samut Songkhram,TH-75,2021,households_internet_not_connected,8.80,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+เพชรบุรี,Phetchaburi,TH-76,2021,households_mobile_phone_have,150.32,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+เพชรบุรี,Phetchaburi,TH-76,2021,households_mobile_phone_none,5.92,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+เพชรบุรี,Phetchaburi,TH-76,2021,households_computer_have,38.59,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+เพชรบุรี,Phetchaburi,TH-76,2021,households_computer_none,117.65,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+เพชรบุรี,Phetchaburi,TH-76,2021,households_internet_connected,135.76,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+เพชรบุรี,Phetchaburi,TH-76,2021,households_internet_not_connected,20.49,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+ประจวบคีรีขันธ์,Prachuap Khiri Khan,TH-77,2021,households_mobile_phone_have,150.47,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+ประจวบคีรีขันธ์,Prachuap Khiri Khan,TH-77,2021,households_mobile_phone_none,6.36,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+ประจวบคีรีขันธ์,Prachuap Khiri Khan,TH-77,2021,households_computer_have,30.64,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+ประจวบคีรีขันธ์,Prachuap Khiri Khan,TH-77,2021,households_computer_none,126.19,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+ประจวบคีรีขันธ์,Prachuap Khiri Khan,TH-77,2021,households_internet_connected,136.47,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+ประจวบคีรีขันธ์,Prachuap Khiri Khan,TH-77,2021,households_internet_not_connected,20.36,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+เชียงใหม่,Chiang Mai,TH-50,2021,households_mobile_phone_have,554.01,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+เชียงใหม่,Chiang Mai,TH-50,2021,households_mobile_phone_none,34.92,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+เชียงใหม่,Chiang Mai,TH-50,2021,households_computer_have,224.14,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+เชียงใหม่,Chiang Mai,TH-50,2021,households_computer_none,364.79,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+เชียงใหม่,Chiang Mai,TH-50,2021,households_internet_connected,488.60,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+เชียงใหม่,Chiang Mai,TH-50,2021,households_internet_not_connected,100.33,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+ลำพูน,Lamphun,TH-51,2021,households_mobile_phone_have,134.16,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+ลำพูน,Lamphun,TH-51,2021,households_mobile_phone_none,8.11,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+ลำพูน,Lamphun,TH-51,2021,households_computer_have,30.27,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+ลำพูน,Lamphun,TH-51,2021,households_computer_none,112.00,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+ลำพูน,Lamphun,TH-51,2021,households_internet_connected,112.32,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+ลำพูน,Lamphun,TH-51,2021,households_internet_not_connected,29.95,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+ลำปาง,Lampang,TH-52,2021,households_mobile_phone_have,251.72,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+ลำปาง,Lampang,TH-52,2021,households_mobile_phone_none,12.40,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+ลำปาง,Lampang,TH-52,2021,households_computer_have,66.24,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+ลำปาง,Lampang,TH-52,2021,households_computer_none,197.88,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+ลำปาง,Lampang,TH-52,2021,households_internet_connected,217.95,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+ลำปาง,Lampang,TH-52,2021,households_internet_not_connected,46.17,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+อุตรดิตถ์,Uttaradit,TH-53,2021,households_mobile_phone_have,143.03,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+อุตรดิตถ์,Uttaradit,TH-53,2021,households_mobile_phone_none,4.89,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+อุตรดิตถ์,Uttaradit,TH-53,2021,households_computer_have,37.06,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+อุตรดิตถ์,Uttaradit,TH-53,2021,households_computer_none,110.86,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+อุตรดิตถ์,Uttaradit,TH-53,2021,households_internet_connected,120.39,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+อุตรดิตถ์,Uttaradit,TH-53,2021,households_internet_not_connected,27.53,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+แพร่,Phrae,TH-54,2021,households_mobile_phone_have,147.75,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+แพร่,Phrae,TH-54,2021,households_mobile_phone_none,6.46,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+แพร่,Phrae,TH-54,2021,households_computer_have,32.29,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+แพร่,Phrae,TH-54,2021,households_computer_none,121.91,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+แพร่,Phrae,TH-54,2021,households_internet_connected,126.02,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+แพร่,Phrae,TH-54,2021,households_internet_not_connected,28.18,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+น่าน,Nan,TH-55,2021,households_mobile_phone_have,150.14,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+น่าน,Nan,TH-55,2021,households_mobile_phone_none,7.14,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+น่าน,Nan,TH-55,2021,households_computer_have,25.30,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+น่าน,Nan,TH-55,2021,households_computer_none,131.98,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+น่าน,Nan,TH-55,2021,households_internet_connected,134.62,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+น่าน,Nan,TH-55,2021,households_internet_not_connected,22.66,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+พะเยา,Phayao,TH-56,2021,households_mobile_phone_have,142.51,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+พะเยา,Phayao,TH-56,2021,households_mobile_phone_none,7.88,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+พะเยา,Phayao,TH-56,2021,households_computer_have,27.61,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+พะเยา,Phayao,TH-56,2021,households_computer_none,122.79,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+พะเยา,Phayao,TH-56,2021,households_internet_connected,113.64,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+พะเยา,Phayao,TH-56,2021,households_internet_not_connected,36.75,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+เชียงราย,Chiang Rai,TH-57,2021,households_mobile_phone_have,390.62,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+เชียงราย,Chiang Rai,TH-57,2021,households_mobile_phone_none,14.43,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+เชียงราย,Chiang Rai,TH-57,2021,households_computer_have,85.07,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+เชียงราย,Chiang Rai,TH-57,2021,households_computer_none,319.98,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+เชียงราย,Chiang Rai,TH-57,2021,households_internet_connected,317.57,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+เชียงราย,Chiang Rai,TH-57,2021,households_internet_not_connected,87.49,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+แม่ฮ่องสอน,Mae Hong Son,TH-58,2021,households_mobile_phone_have,56.49,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+แม่ฮ่องสอน,Mae Hong Son,TH-58,2021,households_mobile_phone_none,8.80,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+แม่ฮ่องสอน,Mae Hong Son,TH-58,2021,households_computer_have,9.07,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+แม่ฮ่องสอน,Mae Hong Son,TH-58,2021,households_computer_none,56.21,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+แม่ฮ่องสอน,Mae Hong Son,TH-58,2021,households_internet_connected,44.12,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+แม่ฮ่องสอน,Mae Hong Son,TH-58,2021,households_internet_not_connected,21.17,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+นครสวรรค์,Nakhon Sawan,TH-60,2021,households_mobile_phone_have,324.44,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+นครสวรรค์,Nakhon Sawan,TH-60,2021,households_mobile_phone_none,17.40,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+นครสวรรค์,Nakhon Sawan,TH-60,2021,households_computer_have,67.90,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+นครสวรรค์,Nakhon Sawan,TH-60,2021,households_computer_none,273.93,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+นครสวรรค์,Nakhon Sawan,TH-60,2021,households_internet_connected,280.00,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+นครสวรรค์,Nakhon Sawan,TH-60,2021,households_internet_not_connected,61.84,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+อุทัยธานี,Uthai Thani,TH-61,2021,households_mobile_phone_have,95.33,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+อุทัยธานี,Uthai Thani,TH-61,2021,households_mobile_phone_none,5.19,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+อุทัยธานี,Uthai Thani,TH-61,2021,households_computer_have,21.43,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+อุทัยธานี,Uthai Thani,TH-61,2021,households_computer_none,79.10,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+อุทัยธานี,Uthai Thani,TH-61,2021,households_internet_connected,78.07,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+อุทัยธานี,Uthai Thani,TH-61,2021,households_internet_not_connected,22.46,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+กำแพงเพชร,Kamphaeng Phet,TH-62,2021,households_mobile_phone_have,231.26,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+กำแพงเพชร,Kamphaeng Phet,TH-62,2021,households_mobile_phone_none,16.80,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+กำแพงเพชร,Kamphaeng Phet,TH-62,2021,households_computer_have,52.36,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+กำแพงเพชร,Kamphaeng Phet,TH-62,2021,households_computer_none,195.70,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+กำแพงเพชร,Kamphaeng Phet,TH-62,2021,households_internet_connected,198.95,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+กำแพงเพชร,Kamphaeng Phet,TH-62,2021,households_internet_not_connected,49.10,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+ตาก,Tak,TH-63,2021,households_mobile_phone_have,142.23,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+ตาก,Tak,TH-63,2021,households_mobile_phone_none,13.71,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+ตาก,Tak,TH-63,2021,households_computer_have,37.09,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+ตาก,Tak,TH-63,2021,households_computer_none,118.85,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+ตาก,Tak,TH-63,2021,households_internet_connected,118.54,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+ตาก,Tak,TH-63,2021,households_internet_not_connected,37.40,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+สุโขทัย,Sukhothai,TH-64,2021,households_mobile_phone_have,200.92,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+สุโขทัย,Sukhothai,TH-64,2021,households_mobile_phone_none,11.63,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+สุโขทัย,Sukhothai,TH-64,2021,households_computer_have,40.87,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+สุโขทัย,Sukhothai,TH-64,2021,households_computer_none,171.68,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+สุโขทัย,Sukhothai,TH-64,2021,households_internet_connected,168.90,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+สุโขทัย,Sukhothai,TH-64,2021,households_internet_not_connected,43.65,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+พิษณุโลก,Phitsanulok,TH-65,2021,households_mobile_phone_have,271.85,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+พิษณุโลก,Phitsanulok,TH-65,2021,households_mobile_phone_none,26.81,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+พิษณุโลก,Phitsanulok,TH-65,2021,households_computer_have,85.96,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+พิษณุโลก,Phitsanulok,TH-65,2021,households_computer_none,212.70,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+พิษณุโลก,Phitsanulok,TH-65,2021,households_internet_connected,253.06,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+พิษณุโลก,Phitsanulok,TH-65,2021,households_internet_not_connected,45.60,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+พิจิตร,Phichit,TH-66,2021,households_mobile_phone_have,181.59,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+พิจิตร,Phichit,TH-66,2021,households_mobile_phone_none,6.55,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+พิจิตร,Phichit,TH-66,2021,households_computer_have,38.07,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+พิจิตร,Phichit,TH-66,2021,households_computer_none,150.07,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+พิจิตร,Phichit,TH-66,2021,households_internet_connected,162.41,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+พิจิตร,Phichit,TH-66,2021,households_internet_not_connected,25.73,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+เพชรบูรณ์,Phetchabun,TH-67,2021,households_mobile_phone_have,291.73,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+เพชรบูรณ์,Phetchabun,TH-67,2021,households_mobile_phone_none,11.84,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+เพชรบูรณ์,Phetchabun,TH-67,2021,households_computer_have,68.22,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+เพชรบูรณ์,Phetchabun,TH-67,2021,households_computer_none,235.35,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+เพชรบูรณ์,Phetchabun,TH-67,2021,households_internet_connected,271.81,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+เพชรบูรณ์,Phetchabun,TH-67,2021,households_internet_not_connected,31.77,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+นครราชสีมา,Nakhon Ratchasima,TH-30,2021,households_mobile_phone_have,734.81,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+นครราชสีมา,Nakhon Ratchasima,TH-30,2021,households_mobile_phone_none,63.02,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+นครราชสีมา,Nakhon Ratchasima,TH-30,2021,households_computer_have,132.17,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+นครราชสีมา,Nakhon Ratchasima,TH-30,2021,households_computer_none,665.66,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+นครราชสีมา,Nakhon Ratchasima,TH-30,2021,households_internet_connected,618.34,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+นครราชสีมา,Nakhon Ratchasima,TH-30,2021,households_internet_not_connected,179.49,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+บุรีรัมย์,Buri Ram,TH-31,2021,households_mobile_phone_have,365.84,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+บุรีรัมย์,Buri Ram,TH-31,2021,households_mobile_phone_none,17.52,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+บุรีรัมย์,Buri Ram,TH-31,2021,households_computer_have,65.09,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+บุรีรัมย์,Buri Ram,TH-31,2021,households_computer_none,318.28,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+บุรีรัมย์,Buri Ram,TH-31,2021,households_internet_connected,330.94,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+บุรีรัมย์,Buri Ram,TH-31,2021,households_internet_not_connected,52.43,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+สุรินทร์,Surin,TH-32,2021,households_mobile_phone_have,315.03,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+สุรินทร์,Surin,TH-32,2021,households_mobile_phone_none,25.00,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+สุรินทร์,Surin,TH-32,2021,households_computer_have,57.51,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+สุรินทร์,Surin,TH-32,2021,households_computer_none,282.52,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+สุรินทร์,Surin,TH-32,2021,households_internet_connected,275.88,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+สุรินทร์,Surin,TH-32,2021,households_internet_not_connected,64.15,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+ศรีษะเกษ,Si Sa Ket,TH-33,2021,households_mobile_phone_have,291.99,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+ศรีษะเกษ,Si Sa Ket,TH-33,2021,households_mobile_phone_none,13.53,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+ศรีษะเกษ,Si Sa Ket,TH-33,2021,households_computer_have,41.83,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+ศรีษะเกษ,Si Sa Ket,TH-33,2021,households_computer_none,263.68,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+ศรีษะเกษ,Si Sa Ket,TH-33,2021,households_internet_connected,246.38,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+ศรีษะเกษ,Si Sa Ket,TH-33,2021,households_internet_not_connected,59.14,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+อุบลราชธานี,Ubon Ratchathani,TH-34,2021,households_mobile_phone_have,517.55,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+อุบลราชธานี,Ubon Ratchathani,TH-34,2021,households_mobile_phone_none,10.81,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+อุบลราชธานี,Ubon Ratchathani,TH-34,2021,households_computer_have,93.91,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+อุบลราชธานี,Ubon Ratchathani,TH-34,2021,households_computer_none,434.45,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+อุบลราชธานี,Ubon Ratchathani,TH-34,2021,households_internet_connected,445.42,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+อุบลราชธานี,Ubon Ratchathani,TH-34,2021,households_internet_not_connected,82.94,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+ยโสธร,Yasothon,TH-35,2021,households_mobile_phone_have,153.90,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+ยโสธร,Yasothon,TH-35,2021,households_mobile_phone_none,6.14,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+ยโสธร,Yasothon,TH-35,2021,households_computer_have,15.38,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+ยโสธร,Yasothon,TH-35,2021,households_computer_none,144.66,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+ยโสธร,Yasothon,TH-35,2021,households_internet_connected,123.84,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+ยโสธร,Yasothon,TH-35,2021,households_internet_not_connected,36.21,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+ชัยภูมิ,Chaiyaphum,TH-36,2021,households_mobile_phone_have,287.74,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+ชัยภูมิ,Chaiyaphum,TH-36,2021,households_mobile_phone_none,23.07,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+ชัยภูมิ,Chaiyaphum,TH-36,2021,households_computer_have,48.83,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+ชัยภูมิ,Chaiyaphum,TH-36,2021,households_computer_none,261.98,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+ชัยภูมิ,Chaiyaphum,TH-36,2021,households_internet_connected,240.78,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+ชัยภูมิ,Chaiyaphum,TH-36,2021,households_internet_not_connected,70.03,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+อำนาจเจริญ,Amnat Charoen,TH-37,2021,households_mobile_phone_have,78.57,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+อำนาจเจริญ,Amnat Charoen,TH-37,2021,households_mobile_phone_none,4.56,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+อำนาจเจริญ,Amnat Charoen,TH-37,2021,households_computer_have,9.70,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+อำนาจเจริญ,Amnat Charoen,TH-37,2021,households_computer_none,73.44,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+อำนาจเจริญ,Amnat Charoen,TH-37,2021,households_internet_connected,62.43,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+อำนาจเจริญ,Amnat Charoen,TH-37,2021,households_internet_not_connected,20.71,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+บึงกาฬ,Bueng Kan,TH-38,2021,households_mobile_phone_have,95.41,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+บึงกาฬ,Bueng Kan,TH-38,2021,households_mobile_phone_none,2.95,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+บึงกาฬ,Bueng Kan,TH-38,2021,households_computer_have,16.36,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+บึงกาฬ,Bueng Kan,TH-38,2021,households_computer_none,81.99,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+บึงกาฬ,Bueng Kan,TH-38,2021,households_internet_connected,83.72,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+บึงกาฬ,Bueng Kan,TH-38,2021,households_internet_not_connected,14.63,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+หนองบัวลำภู,Nong Bua Lam Phu,TH-39,2021,households_mobile_phone_have,136.94,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+หนองบัวลำภู,Nong Bua Lam Phu,TH-39,2021,households_mobile_phone_none,5.00,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+หนองบัวลำภู,Nong Bua Lam Phu,TH-39,2021,households_computer_have,26.90,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+หนองบัวลำภู,Nong Bua Lam Phu,TH-39,2021,households_computer_none,115.04,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+หนองบัวลำภู,Nong Bua Lam Phu,TH-39,2021,households_internet_connected,125.05,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+หนองบัวลำภู,Nong Bua Lam Phu,TH-39,2021,households_internet_not_connected,16.89,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+ขอนแก่น,Khon Kaen,TH-40,2021,households_mobile_phone_have,570.03,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+ขอนแก่น,Khon Kaen,TH-40,2021,households_mobile_phone_none,21.95,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+ขอนแก่น,Khon Kaen,TH-40,2021,households_computer_have,154.04,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+ขอนแก่น,Khon Kaen,TH-40,2021,households_computer_none,437.94,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+ขอนแก่น,Khon Kaen,TH-40,2021,households_internet_connected,514.85,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+ขอนแก่น,Khon Kaen,TH-40,2021,households_internet_not_connected,77.13,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+อุดรธานี,Udon Thani,TH-41,2021,households_mobile_phone_have,350.35,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+อุดรธานี,Udon Thani,TH-41,2021,households_mobile_phone_none,22.25,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+อุดรธานี,Udon Thani,TH-41,2021,households_computer_have,67.23,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+อุดรธานี,Udon Thani,TH-41,2021,households_computer_none,305.37,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+อุดรธานี,Udon Thani,TH-41,2021,households_internet_connected,329.62,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+อุดรธานี,Udon Thani,TH-41,2021,households_internet_not_connected,42.98,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+เลย,Loei,TH-42,2021,households_mobile_phone_have,148.61,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+เลย,Loei,TH-42,2021,households_mobile_phone_none,8.39,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+เลย,Loei,TH-42,2021,households_computer_have,28.63,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+เลย,Loei,TH-42,2021,households_computer_none,128.37,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+เลย,Loei,TH-42,2021,households_internet_connected,121.46,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+เลย,Loei,TH-42,2021,households_internet_not_connected,35.54,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+หนองคาย,Nong Khai,TH-43,2021,households_mobile_phone_have,132.91,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+หนองคาย,Nong Khai,TH-43,2021,households_mobile_phone_none,5.37,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+หนองคาย,Nong Khai,TH-43,2021,households_computer_have,29.03,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+หนองคาย,Nong Khai,TH-43,2021,households_computer_none,109.26,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+หนองคาย,Nong Khai,TH-43,2021,households_internet_connected,113.28,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+หนองคาย,Nong Khai,TH-43,2021,households_internet_not_connected,25.01,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+มหาสารคาม,Maha Sarakham,TH-44,2021,households_mobile_phone_have,251.02,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+มหาสารคาม,Maha Sarakham,TH-44,2021,households_mobile_phone_none,9.23,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+มหาสารคาม,Maha Sarakham,TH-44,2021,households_computer_have,67.86,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+มหาสารคาม,Maha Sarakham,TH-44,2021,households_computer_none,192.40,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+มหาสารคาม,Maha Sarakham,TH-44,2021,households_internet_connected,231.32,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+มหาสารคาม,Maha Sarakham,TH-44,2021,households_internet_not_connected,28.94,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+ร้อยเอ็ด,Roi Et,TH-45,2021,households_mobile_phone_have,325.18,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+ร้อยเอ็ด,Roi Et,TH-45,2021,households_mobile_phone_none,13.51,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+ร้อยเอ็ด,Roi Et,TH-45,2021,households_computer_have,47.00,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+ร้อยเอ็ด,Roi Et,TH-45,2021,households_computer_none,291.69,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+ร้อยเอ็ด,Roi Et,TH-45,2021,households_internet_connected,293.18,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+ร้อยเอ็ด,Roi Et,TH-45,2021,households_internet_not_connected,45.51,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+กาฬสินธุ์,Kalasin,TH-46,2021,households_mobile_phone_have,229.67,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+กาฬสินธุ์,Kalasin,TH-46,2021,households_mobile_phone_none,10.36,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+กาฬสินธุ์,Kalasin,TH-46,2021,households_computer_have,32.93,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+กาฬสินธุ์,Kalasin,TH-46,2021,households_computer_none,207.10,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+กาฬสินธุ์,Kalasin,TH-46,2021,households_internet_connected,195.32,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+กาฬสินธุ์,Kalasin,TH-46,2021,households_internet_not_connected,44.71,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+สกลนคร,Sakon Nakhon,TH-47,2021,households_mobile_phone_have,233.34,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+สกลนคร,Sakon Nakhon,TH-47,2021,households_mobile_phone_none,24.33,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+สกลนคร,Sakon Nakhon,TH-47,2021,households_computer_have,34.09,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+สกลนคร,Sakon Nakhon,TH-47,2021,households_computer_none,223.58,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+สกลนคร,Sakon Nakhon,TH-47,2021,households_internet_connected,207.64,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+สกลนคร,Sakon Nakhon,TH-47,2021,households_internet_not_connected,50.03,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+นครพนม,Nakhon Phanom,TH-48,2021,households_mobile_phone_have,167.60,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+นครพนม,Nakhon Phanom,TH-48,2021,households_mobile_phone_none,8.80,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+นครพนม,Nakhon Phanom,TH-48,2021,households_computer_have,39.52,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+นครพนม,Nakhon Phanom,TH-48,2021,households_computer_none,136.87,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+นครพนม,Nakhon Phanom,TH-48,2021,households_internet_connected,151.99,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+นครพนม,Nakhon Phanom,TH-48,2021,households_internet_not_connected,24.40,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+มุกดาหาร,Mukdahan,TH-49,2021,households_mobile_phone_have,103.35,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+มุกดาหาร,Mukdahan,TH-49,2021,households_mobile_phone_none,6.12,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+มุกดาหาร,Mukdahan,TH-49,2021,households_computer_have,19.77,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+มุกดาหาร,Mukdahan,TH-49,2021,households_computer_none,89.70,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+มุกดาหาร,Mukdahan,TH-49,2021,households_internet_connected,96.76,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+มุกดาหาร,Mukdahan,TH-49,2021,households_internet_not_connected,12.71,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+นครศรีธรรมราช,Nakhon Si Thammarat,TH-80,2021,households_mobile_phone_have,485.41,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+นครศรีธรรมราช,Nakhon Si Thammarat,TH-80,2021,households_mobile_phone_none,13.30,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+นครศรีธรรมราช,Nakhon Si Thammarat,TH-80,2021,households_computer_have,91.75,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+นครศรีธรรมราช,Nakhon Si Thammarat,TH-80,2021,households_computer_none,406.97,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+นครศรีธรรมราช,Nakhon Si Thammarat,TH-80,2021,households_internet_connected,434.49,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+นครศรีธรรมราช,Nakhon Si Thammarat,TH-80,2021,households_internet_not_connected,64.23,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+กระบี่,Krabi,TH-81,2021,households_mobile_phone_have,112.20,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+กระบี่,Krabi,TH-81,2021,households_mobile_phone_none,5.66,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+กระบี่,Krabi,TH-81,2021,households_computer_have,24.62,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+กระบี่,Krabi,TH-81,2021,households_computer_none,93.24,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+กระบี่,Krabi,TH-81,2021,households_internet_connected,105.93,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+กระบี่,Krabi,TH-81,2021,households_internet_not_connected,11.93,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+พังงา,Phangnga,TH-82,2021,households_mobile_phone_have,85.31,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+พังงา,Phangnga,TH-82,2021,households_mobile_phone_none,4.17,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+พังงา,Phangnga,TH-82,2021,households_computer_have,16.41,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+พังงา,Phangnga,TH-82,2021,households_computer_none,73.07,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+พังงา,Phangnga,TH-82,2021,households_internet_connected,79.88,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+พังงา,Phangnga,TH-82,2021,households_internet_not_connected,9.60,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+ภูเก็ต,Phuket,TH-83,2021,households_mobile_phone_have,165.70,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+ภูเก็ต,Phuket,TH-83,2021,households_mobile_phone_none,0.61,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+ภูเก็ต,Phuket,TH-83,2021,households_computer_have,54.44,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+ภูเก็ต,Phuket,TH-83,2021,households_computer_none,111.87,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+ภูเก็ต,Phuket,TH-83,2021,households_internet_connected,162.83,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+ภูเก็ต,Phuket,TH-83,2021,households_internet_not_connected,3.48,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+สุราษฎร์ธานี,Surat Thani,TH-84,2021,households_mobile_phone_have,339.67,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+สุราษฎร์ธานี,Surat Thani,TH-84,2021,households_mobile_phone_none,5.74,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+สุราษฎร์ธานี,Surat Thani,TH-84,2021,households_computer_have,76.05,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+สุราษฎร์ธานี,Surat Thani,TH-84,2021,households_computer_none,269.36,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+สุราษฎร์ธานี,Surat Thani,TH-84,2021,households_internet_connected,321.89,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+สุราษฎร์ธานี,Surat Thani,TH-84,2021,households_internet_not_connected,23.52,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+ระนอง,Ranong,TH-85,2021,households_mobile_phone_have,82.07,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+ระนอง,Ranong,TH-85,2021,households_mobile_phone_none,1.69,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+ระนอง,Ranong,TH-85,2021,households_computer_have,11.59,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+ระนอง,Ranong,TH-85,2021,households_computer_none,72.17,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+ระนอง,Ranong,TH-85,2021,households_internet_connected,75.69,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+ระนอง,Ranong,TH-85,2021,households_internet_not_connected,8.08,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+ชุมพร,Chumphon,TH-86,2021,households_mobile_phone_have,167.29,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+ชุมพร,Chumphon,TH-86,2021,households_mobile_phone_none,5.25,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+ชุมพร,Chumphon,TH-86,2021,households_computer_have,40.07,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+ชุมพร,Chumphon,TH-86,2021,households_computer_none,132.47,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+ชุมพร,Chumphon,TH-86,2021,households_internet_connected,151.28,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+ชุมพร,Chumphon,TH-86,2021,households_internet_not_connected,21.26,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+สงขลา,Songkhla,TH-90,2021,households_mobile_phone_have,486.53,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+สงขลา,Songkhla,TH-90,2021,households_mobile_phone_none,10.33,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+สงขลา,Songkhla,TH-90,2021,households_computer_have,132.85,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+สงขลา,Songkhla,TH-90,2021,households_computer_none,364.01,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+สงขลา,Songkhla,TH-90,2021,households_internet_connected,450.08,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+สงขลา,Songkhla,TH-90,2021,households_internet_not_connected,46.78,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+สตูล,Satun,TH-91,2021,households_mobile_phone_have,78.68,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+สตูล,Satun,TH-91,2021,households_mobile_phone_none,2.31,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+สตูล,Satun,TH-91,2021,households_computer_have,18.26,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+สตูล,Satun,TH-91,2021,households_computer_none,62.73,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+สตูล,Satun,TH-91,2021,households_internet_connected,74.78,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+สตูล,Satun,TH-91,2021,households_internet_not_connected,6.20,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+ตรัง,Trang,TH-92,2021,households_mobile_phone_have,194.57,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+ตรัง,Trang,TH-92,2021,households_mobile_phone_none,4.31,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+ตรัง,Trang,TH-92,2021,households_computer_have,47.86,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+ตรัง,Trang,TH-92,2021,households_computer_none,151.03,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+ตรัง,Trang,TH-92,2021,households_internet_connected,184.38,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+ตรัง,Trang,TH-92,2021,households_internet_not_connected,14.51,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+พัทลุง,Phattalung,TH-93,2021,households_mobile_phone_have,162.89,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+พัทลุง,Phattalung,TH-93,2021,households_mobile_phone_none,11.58,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+พัทลุง,Phattalung,TH-93,2021,households_computer_have,35.18,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+พัทลุง,Phattalung,TH-93,2021,households_computer_none,139.29,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+พัทลุง,Phattalung,TH-93,2021,households_internet_connected,143.67,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+พัทลุง,Phattalung,TH-93,2021,households_internet_not_connected,30.79,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+ปัตตานี,Pattani,TH-94,2021,households_mobile_phone_have,153.52,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+ปัตตานี,Pattani,TH-94,2021,households_mobile_phone_none,7.56,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+ปัตตานี,Pattani,TH-94,2021,households_computer_have,28.49,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+ปัตตานี,Pattani,TH-94,2021,households_computer_none,132.60,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+ปัตตานี,Pattani,TH-94,2021,households_internet_connected,145.46,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+ปัตตานี,Pattani,TH-94,2021,households_internet_not_connected,15.62,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+ยะลา,Yala,TH-95,2021,households_mobile_phone_have,118.89,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+ยะลา,Yala,TH-95,2021,households_mobile_phone_none,4.74,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+ยะลา,Yala,TH-95,2021,households_computer_have,30.61,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+ยะลา,Yala,TH-95,2021,households_computer_none,93.02,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+ยะลา,Yala,TH-95,2021,households_internet_connected,109.36,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+ยะลา,Yala,TH-95,2021,households_internet_not_connected,14.26,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+นราธิวาส,Narathiwat,TH-96,2021,households_mobile_phone_have,161.77,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+นราธิวาส,Narathiwat,TH-96,2021,households_mobile_phone_none,9.99,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+นราธิวาส,Narathiwat,TH-96,2021,households_computer_have,35.68,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+นราธิวาส,Narathiwat,TH-96,2021,households_computer_none,136.08,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+นราธิวาส,Narathiwat,TH-96,2021,households_internet_connected,148.68,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th
+นราธิวาส,Narathiwat,TH-96,2021,households_internet_not_connected,23.08,thousand households,https://www.nso.go.th/nsoweb/downloadFile/stat_main_nso/aris/file_th

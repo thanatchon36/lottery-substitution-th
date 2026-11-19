@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this code or design, please cite the paper."
+title: "Where Does the Demand Go? Legal Digital Lottery and Substitution toward Underground and Online Gambling in Thailand"
+authors:
+  - family-names: Chongmankhong
+    given-names: Thanatchon
+date-released: 2026-11-17
+version: "2.0"
+license: MIT

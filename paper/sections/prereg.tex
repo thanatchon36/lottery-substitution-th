@@ -1,0 +1,29 @@
+\section{Registered hypotheses and decision rules}\label{sec:prereg}
+
+The pre-analysis plan in the replication package was locked, and its SHA-256 hash recorded, before any Google Trends outcome series was downloaded. At that point the repository held only the draw calendar and the pandemic stringency index. This section summarises the plan; the plan itself governs where the two differ.
+
+\paragraph{Hypotheses.} H1 to H5 correspond to predictions P1 to P5 of \cref{sec:framework}: a fall in pre-draw underground-lottery search (H1), larger in cycles with a larger digital quota (H2); a fall in the share of illegal lottery products relative to other gambling that is larger in more digitally ready provinces (H3); a rise in other online gambling relative to the digital control, also larger in those provinces (H4); and, during the 2020 draw gap, a rise of foreign numbers games relative to other gambling (H5). All tests are two-sided.
+
+\paragraph{Primary statistics.} $P1$ (Design A, with the trend terms), $P2$ and $P3$ (Design C) form the confirmatory family and are Holm-adjusted. A design whose recalibrated power at a 15\% effect falls below 0.60 at Stage 1 leaves the family and is reported as exploratory.
+
+\paragraph{What the results will be taken to show.} \Cref{tab:interpretation} fixes the reading of each pattern in advance. Two features deserve comment. First, a negative $P2$ alone is not evidence of substitution, because the gateway channel also lowers the share of illegal lottery products by raising other gambling (\cref{sec:framework}); the plan therefore also requires the implied effect relative to the digital control, $P2+P3$, to be negative. Second, $P1$ measures a change in the shape of the draw cycle, and by \cref{prop:shape} it is reported as a lower bound on the proportional fall in buying-related search rather than as the fall itself.
+
+\begin{table}[t]
+\centering
+\caption{Registered interpretation of the primary results}
+\label{tab:interpretation}
+\small
+\begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}p{5.6cm}>{\raggedright\arraybackslash}X@{}}
+\toprule
+Pattern & Conclusion \\
+\midrule
+$P1<0$ and $P2<0$, at least one significant after Holm; $P2+P3<0$; no validated design significant in the opposite direction & Substitution away from illegal lottery products. $P1$ reported as a lower bound on the fall in buying-related search. \\
+$P3>0$, significant after Holm; pre-period coefficients jointly insignificant at 10\% & Gateway toward online gambling, whether or not substitution is also found. \\
+$P2<0$ significant but $P2+P3\ge 0$ & The share of illegal lottery products fell because other gambling rose; no evidence of substitution. \\
+$P1$ and $P2$ of opposite signs, both significant & Designs disagree; reported as such with the threats specific to each (\cref{tab:designs}). \\
+None significant & Inconclusive. The minimum detectable effect of each design is reported, and the paper states which effect sizes the data rule out. \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\paragraph{Deviations.} Every change to the plan is logged with its date and reason, and the registered and revised results are both reported. The Stage 1 results and the decisions they forced were locked in an addendum before any post-2021 value was read (\cref{sec:stage1}): $P1$ became exploratory, $P2$ and $P3$ could not be estimated, a placebo-differenced $P1$ was added, and Design B was replaced by an exploratory comparison of weekly ratios.

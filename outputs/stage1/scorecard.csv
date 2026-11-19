@@ -1,0 +1,14 @@
+group,test,estimate,se,p,result,pre_drift_per_year,pre_drift_p,window
+U,V1 own-draw response (Thai draw),0.6689393880474381,0.030252666994270018,7.880031512295696e-19,pass,-0.055314703238278355,5.77601926266187e-05,
+F,"Thai-draw response (cross-draw, proxy)",-0.041598467953366615,0.013625081954369695,0.005042613073593311,reported,-0.01665662755016573,0.020502628397475315,
+G,"Thai-draw response (cross-draw, proxy)",-0.027123199723930354,0.008355808097578223,0.0031175705921861196,reported,0.0022165123324449677,0.6308901748674898,
+R,V1 own-draw response (Thai draw),0.6937862724356864,0.03142837723989132,8.221811785378843e-19,pass,-0.07598901682696597,4.843353424559804e-12,
+L,V1/V4 draw response,,,,too little pre-2022 search (fewer than half of days non-zero),,,
+P,V4 placebo: no draw response,-0.04880413268794001,0.005831502788372152,5.584057921660482e-09,fail,-0.0005399474802853495,0.8520193030445938,
+U vs F,V1 proxy: U draw response / other's,668939388.0474381,,,pass,,,
+U vs G,V1 proxy: U draw response / other's,668939388.0474381,,,pass,,,
+U,V3 draw gap (fall >= 30%),-0.2381260915748078,0.14164914701106582,0.05485090036409115,fail,,,2019-12-06 to 2020-08-01
+R,V3 draw gap (fall >= 30%),-0.6754300283314951,0.3948552220769666,0.004374821705762576,pass,,,2019-12-06 to 2020-08-01
+-,V2 schedule change,,,,not computable: data missing,,,
+-,V5 reliability (draw 2),,,,not computable: data missing,,,
+-,V6 external (province data),,,,not computable: data missing,,,

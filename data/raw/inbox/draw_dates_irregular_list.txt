@@ -1,0 +1,3 @@
+Irregular dates in data/raw/auto/draw_dates.csv (not on 1st or 16th): 55 total.
+Pattern-consistent (not checked individually): 30 Dec each year (year-end), 2 May each year (Labour/Coronation shift), 17 Jan each year (Teachers' Day).
+Checked individually: the 8 one-off dates in draw_dates_check.csv.

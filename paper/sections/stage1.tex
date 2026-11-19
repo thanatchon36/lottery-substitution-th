@@ -1,0 +1,34 @@
+\section{Stage 1: validation and recalibration}\label{sec:stage1}
+
+The data were collected after the plan was locked. Two parts of the request plan succeeded: the national daily series, one group per request (Design A), and the national weekly series (Design B), each downloaded once. Google refused the provincial requests needed for Design C, and the second download, the donor categories and most province covariates could not be obtained. Stage 1 used the daily series up to December 2021 only: \SoneDays{} days in \SoneCycles{} draw cycles. Its results, and the decisions they triggered, were locked in an addendum to the plan before any later value was read.
+
+\subsection{Do the measures track their products?}
+
+\Cref{tab:scorecard} reports the tests that the data allow, and \cref{fig:stage1} shows the pre-2022 cycle profiles. Search for the underground lottery rises sharply before every official draw: on average by \SoneUResp{} log points over the four days up to the draw, about \SoneUPct, concentrated on the day before and the day of the draw. Search for draw results, $R$, rises even more on and after the draw. Search for foreign numbers games and for online casinos does not rise on Thai draw days. On these tests the underground-lottery measure tracks its product.
+
+Two tests fail, and both are informative. The placebo terms fall on draw days, changing by \SonePDrawDay{} on the draw day itself (V4). Online gambling changes by a similar amount (\SoneGDrawDay). The explanation is mechanical. Google Trends reports each term as a share of all searches, and on draw days total Thai search jumps as millions of people check their numbers, so the share of every unrelated term falls. The underground-lottery index is measured the same way, so a change after 2022 in how many people check results through Google would move its draw-day profile with no change in underground demand. The addendum therefore adds a placebo-differenced version of $P1$, the change in the underground-lottery profile minus the change in the placebo profile, which removes this denominator effect.
+
+The second failure is V3. During the 61 days without an official draw in 2020, search for draw results changed by \SoneRGap, but search for the underground lottery changed by only \SoneUGap{} ($p=\SoneUGapP$), short of the registered 30\%. Either much underground-lottery search is not made with intent to buy, or underground operators continued to take bets settled on other results while the official draw was suspended. The first reading is the one \cref{prop:shape} anticipates; under it, the within-cycle design recovers a lower bound.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\textwidth]{figures/fig_stage1.pdf}
+\caption{Draw-cycle profiles before 2022}
+\label{fig:stage1}
+\par\smallskip
+\begin{minipage}{0.97\textwidth}\footnotesize
+\textit{Notes:} Coefficients on days to the next draw in conditional Poisson regressions with draw-cycle fixed effects and day-of-week effects, daily Google Trends data, 2015--2021; reference days $k\le -8$; bars are 95\% confidence intervals, clustered by quarter. Shaded days enter $P1$. Panel (b) shows the draw-day fall in unrelated terms that motivates the placebo-differenced estimate.
+\end{minipage}
+\end{figure}
+
+\subsection{Drift and power}
+
+Before 2022 the underground lottery's pre-draw spike shrank by \SoneUDrift\% a year, and the draw-result spike by \SoneRDrift\% a year. Both trends are significant. This is the drift that the pre-data simulations warned about (\cref{sec:simulation}): without trend terms, any continuation of it after 2022 would be read as a policy effect.
+
+The data are also much noisier than the simulations assumed. The median daily value of the underground-lottery index is \SoneMedian, and the day-level residual has a standard deviation of \SoneResidSd{} log points with little autocorrelation, the signature of sampling noise in a low-volume term. Re-running the Design A simulations with these values gives a standard deviation of \SoneSdEst{} for $P1$ and power of \SonePowerFifteen{} against a 15\% fall (\SonePowerTwenty{} against 20\%). By the registered rule (power below 0.60), $P1$ is exploratory. Averaging repeated downloads would help: if all the residual noise were sampling noise, power at 15\% would be \SonePowerTwoDl{} with two downloads and \SonePowerFourDl{} with four.
+
+\subsection{Consequences for Stage 2}
+
+With $P1$ exploratory and $P2$ and $P3$ impossible to estimate, the confirmatory family of the plan is empty. The addendum records this and fixes what follows. Every estimate in \cref{sec:results} is exploratory, and the paper does not draw the registered conclusions of ``substitution'' or ``gateway''. The weekly analysis takes an exploratory form because only one Thai donor series is available. The dose analysis is not run because per-draw quotas could not be obtained.
+
+\input{tables/tab_scorecard}

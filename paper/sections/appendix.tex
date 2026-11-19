@@ -1,0 +1,35 @@
+\section{Proofs}\label{app:proofs}
+
+\paragraph{Nested logit derivatives.} Let $\tilde V_j = V_j/(1-\sigma)$, $D_g = \sum_{k\in g} e^{\tilde V_k}$, $s_{j|g} = e^{\tilde V_j}/D_g$, $s_g = D_g^{1-\sigma}/\Sigma$ with $\Sigma=\sum_h D_h^{1-\sigma}$, and $s_j=s_{j|g}s_g$. Then $\ln s_j = \tilde V_j - \sigma \ln D_{g(j)} - \ln \Sigma$. For the nest $N$ containing $L$, $\partial \ln D_N/\partial V_L = s_{L|N}/(1-\sigma)$, and
+\[
+\frac{\partial \ln \Sigma}{\partial V_L} = \frac{(1-\sigma)D_N^{1-\sigma}}{\Sigma}\,\frac{\partial \ln D_N}{\partial V_L} = s_N\, s_{L|N} = s_L .
+\]
+Hence $\partial \ln s_U/\partial V_L = -\frac{\sigma}{1-\sigma}s_{L|N} - s_L$ for $U\in N$, and $\partial \ln s_j/\partial V_L = -s_L$ for $j$ outside $N$, since only $\Sigma$ depends on $V_L$. \Cref{eq:ratios} follows by differencing.
+
+\paragraph{Proof of \cref{prop:shape}.} Write $R_k(\Delta) = \ln\bigl(b_k T(1-\Delta) + I(1-\rho\Delta)\bigr) - \ln\bigl(b_r T(1-\Delta) + I(1-\rho\Delta)\bigr)$, dropping product and cycle subscripts; the factor $A_{c}$ cancels. Then
+\[
+R_k'(0) = -\frac{b_kT + \rho I}{b_kT + I} + \frac{b_rT+\rho I}{b_rT+I} = -\bigl[w_k + \rho(1-w_k)\bigr] + \bigl[w_r + \rho(1-w_r)\bigr] = -(1-\rho)(w_k - w_r),
+\]
+and $\theta_k = R_k(\Delta) - R_k(0) \approx R_k'(0)\,\Delta$. \qed
+
+\paragraph{Proof of \cref{prop:windows}.} Let window $w$ report $S^{w}_{d} = c_w \, \tilde S_d \, \eta_{wd}$ for days $d$ in the window, with normalisation constant $c_w$ and sampling and rounding error $\eta_{wd}$. If cycle $i$ is read entirely from window $w(i)$, then in a model $\E[S_d]=\exp(\mu_{i(d)} + x_d'\beta)$ the constant enters as $\mu_{i} + \ln c_{w(i)}$, which is itself a cycle effect. The Poisson pseudo-likelihood with cycle effects depends on the data only through within-cycle shares $S_d/\sum_{d'\in i}S_{d'}$, from which $c_{w(i)}$ cancels. \qed
+
+\section{Estimators}\label{app:estimators}
+
+\paragraph{Conditional Poisson (Design A).} With cycle effects concentrated out, the score for $\beta$ is $\sum_i\sum_{d\in i} x_d\,(S_d - \bar S_i\,p_d)$ with $p_d = e^{x_d'\beta}/\sum_{d'\in i} e^{x_{d'}'\beta}$ and $\bar S_i = \sum_{d\in i} S_d$; the information matrix is $\sum_i \bar S_i\bigl(\sum_{d\in i}p_d x_d x_d' - \bar x_i \bar x_i'\bigr)$ with $\bar x_i=\sum_{d\in i}p_dx_d$. Newton steps converge in five to seven iterations. The estimator equals Poisson PML with a dummy for every cycle \citep{hausman1984}; the unit tests check this against a dummy-variable fit.
+
+\paragraph{GLM with absorbed fixed effects (Design C).} Each IRLS step regresses the working response on the regressors of interest after both have been residualised on all fixed effects by weighted alternating projections, as in \citet{correia2020}. Because anything in the span of the fixed effects can be removed before projecting, each step starts from the previous step's residuals, which cuts the number of sweeps sharply. The binomial version with trials $Y^{UF}+Y^{G}$ is the Poisson model for the two series with province-by-month effects, conditioned on their sum.
+
+\paragraph{Wild score bootstrap.} For a linear combination $r'\beta$, with cluster scores $s_g$ and inverse information $H^{-1}$, each draw forms $\sum_g \omega_g\, r'H^{-1}s_g$ with Webb six-point weights $\omega_g$ and studentises it by its own cluster sum of squares; the $p$-value is the share of draws at least as large in absolute value as the observed $t$ statistic \citep{kline2012,cameron2008}.
+
+\paragraph{Synthetic DiD (Design B).} Unit weights solve $\min_{\omega\in\Delta}\lVert \tilde Y_{\text{co,pre}}'\omega - \tilde y_{\text{tr,pre}}\rVert^2 + \zeta^2 T_0\lVert\omega\rVert^2$ on series demeaned over the pre-period, with $\zeta = T_{\text{post}}^{1/4}\hat\sigma$ and $\hat\sigma$ the standard deviation of first differences of the donors; time weights solve the analogous problem across donors without regularisation. Both are computed by accelerated projected gradient on the simplex \citep{arkhangelsky2021}.
+
+\paragraph{Relative-magnitude bounds.} Under the restriction that each post-period change in the parallel-trend violation is at most $\bar M$ times the largest pre-period change $D$, the violation in post bin $h$ is at most $(h+1)\bar M D$, and its average over $H$ bins at most $\bar M D (H+1)/2$. The simulations use the resulting conservative interval and report the breakdown value of $\bar M$; the application uses the full procedure of \citet{rambachan2023}.
+
+\section{Simulation parameters}\label{app:params}
+
+\input{tables/tab_params}
+
+\section{Data requests}\label{app:requests}
+
+\input{tables/tab_requests}

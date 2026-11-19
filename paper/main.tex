@@ -1,0 +1,72 @@
+\documentclass{article}
+\usepackage{arxiv}
+\usepackage{fontspec}
+\setmainfont{Latin Modern Roman}[SmallCapsFont={Latin Modern Roman Caps}]
+\newfontfamily\thai[Path=../assets/fonts/, Scale=0.92, BoldFont=Sarabun-Bold.ttf, ItalicFont=Sarabun-Italic.ttf]{Sarabun-Regular.ttf}
+\newcommand{\thw}[1]{{\thai #1}}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage{booktabs,tabularx,multirow,array}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage[authoryear,round]{natbib}
+\usepackage{microtype}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning,fit,calc,shapes.geometric,backgrounds}
+\usepackage{enumitem}
+\setlist{nosep,leftmargin=*}
+\usepackage{caption}
+\captionsetup{font=small,labelfont=bf,skip=4pt}
+\usepackage{float}
+\usepackage{placeins}
+\usepackage[colorlinks=true,linkcolor=blue!50!black,citecolor=blue!50!black,urlcolor=blue!50!black]{hyperref}
+\usepackage[capitalise,noabbrev]{cleveref}
+
+\newtheorem{proposition}{Proposition}
+\newtheorem{assumption}{Assumption}
+\theoremstyle{remark}
+\newtheorem*{remark}{Remark}
+\DeclareMathOperator{\E}{\mathbb{E}}
+\newcommand{\Post}{\mathrm{Post}}
+\renewcommand{\topfraction}{0.9}
+\renewcommand{\bottomfraction}{0.8}
+\renewcommand{\textfraction}{0.1}
+\renewcommand{\floatpagefraction}{0.75}
+\setcounter{topnumber}{3}
+\setcounter{totalnumber}{4}
+
+\input{tables/macros}
+\renewcommand{\shorttitle}{Legal Digital Lottery and Illegal Gambling in Thailand}
+\renewcommand{\headeright}{Working paper}
+\renewcommand{\undertitle}{Registered design, simulation evidence and exploratory estimates}
+
+\title{Where Does the Demand Go? Legal Digital Lottery and Substitution toward Underground and Online Gambling in Thailand}
+\author{Thanatchon Chongmankhong}
+\date{November 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+\input{sections/abstract}
+\end{abstract}
+
+\keywords{illegal gambling \and lotteries \and substitution \and Google Trends \and difference-in-differences \and pre-registration \and Thailand}
+
+\input{sections/intro}
+\input{sections/background}
+\input{sections/framework}
+\input{sections/data}
+\input{sections/strategy}
+\input{sections/simulation}
+\input{sections/prereg}
+\input{sections/stage1}
+\input{sections/results}
+\input{sections/discussion}
+
+\bibliographystyle{plainnat}
+\bibliography{refs}
+
+\clearpage
+\appendix
+\input{sections/appendix}
+\end{document}

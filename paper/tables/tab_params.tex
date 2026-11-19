@@ -1,0 +1,31 @@
+\begin{table}[H]
+\centering
+\caption{Parameters of the pre-data simulations}
+\label{tab:params}
+\small
+\begin{tabularx}{\textwidth}{@{}l >{\raggedright\arraybackslash}p{5.0cm} >{\raggedright\arraybackslash}X c@{}}
+\toprule
+Design & Parameter & Value & Recalibrated at Stage 1 \\
+\midrule
+A & Pre-draw profile, $k=-3..0$ (log) & 0.30, 0.50, 0.80, 1.10 (strong); half (weak) & yes \\
+A & Daily noise & AR(1), $\rho=0.6$, sd 0.12; random walk sd 0.005 & yes \\
+A & Sampled searches per baseline day & 5, 25, 100, 400 & yes \\
+A & Measurement breaks & +0.30 (2016), $-0.25$ (2022), log points & no \\
+A & Profile drift (threat) & 4\% of amplitude per year & no \\
+A & Replications & 300 per cell; 150 for randomisation inference & -- \\
+C & Provinces; months & 77; 2015-01 to 2026-10 & no \\
+C & Population (millions) & log-normal, median 0.7, $\sigma$ 0.65; Bangkok 5.5 & yes \\
+C & Readiness--population correlation & 0.6 & yes \\
+C & Sampled searches per month (median province) & 60 & yes \\
+C & Common digital trend (S1) & 0.03 per year per SD & no \\
+C & Lottery-specific trend (S2) & 0.015 per year per SD & no \\
+C & Replications & 150 per cell & -- \\
+B & Weeks; treatment week; break week & 615; 390; 364 & no \\
+B & Donors & 8 Thai, 8 foreign & no \\
+B & Break size (B2) & mean -0.2, sd 0.1 across Thai series & no \\
+B & Replications & 150 per cell & -- \\
+\bottomrule
+\end{tabularx}
+\par\smallskip
+\begin{minipage}{\textwidth}\footnotesize \textit{Notes:} Values from \texttt{config/params.yaml}, fixed before any outcome data were downloaded. Parameters marked ``yes'' are re-estimated on pre-2022 data at Stage 1 and the power analysis is re-run.\end{minipage}
+\end{table}

@@ -1,0 +1,21 @@
+\begin{table}[t]
+\centering
+\caption{Stage 1 validation scorecard (data to December 2021)}
+\label{tab:scorecard}
+\small
+\begin{tabularx}{\textwidth}{@{}l l >{\raggedright\arraybackslash}X r r l@{}}
+\toprule
+Test & Group & What is measured & Estimate & $p$ & Result \\
+\midrule
+V1 & $U$ & Average log rise on $k=-3,\dots,0$ & 0.67 & 8e-19 & pass \\
+V1 & $R$ & Average log rise on $k=-3,\dots,0$ & 0.69 & 8e-19 & pass \\
+V1 (proxy) & $F$, $G$ & Response to Thai draws (should be small) & $-$0.042, $-$0.027 & & consistent \\
+V3 & $U$ & Change during the 2020 draw gap & $-$24\% & 0.05 & fail \\
+V3 & $R$ & Change during the 2020 draw gap & $-$68\% & 0.00 & pass \\
+V4 & $P$ & Average log change on $k=-3,\dots,0$ & $-$0.049 & 6e-09 & fail \\
+V2, V5, V6 & -- & Schedule change; repeat downloads; province data & -- & -- & not run \\
+\bottomrule
+\end{tabularx}
+\par\smallskip
+\begin{minipage}{\textwidth}\footnotesize \textit{Notes:} Conditional Poisson regressions with draw-cycle fixed effects and day-of-week effects on daily Google Trends data, one download, 2482 days in 163 draw cycles, 2015--2021; standard errors clustered by quarter. V3: Poisson regression within the request window containing the gap, with trend, day-of-week and draw-cycle controls, HAC standard errors. Thresholds as registered (\cref{tab:validation}). V2, V5 and V6 need data that could not be obtained.\end{minipage}
+\end{table}

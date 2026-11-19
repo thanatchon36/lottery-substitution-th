@@ -1,0 +1,18 @@
+id,start,end,type,description,used_in,status,source
+E01,2016-01-01,,measurement,Google Trends data-collection change (Trends footnote),A;B;C,verify,Google Trends interface note
+E02,2022-01-01,,measurement,Google Trends data-collection change (Trends footnote),A;B;C,verify,Google Trends interface note
+E03,2020-03-17,2020-05-15,stock-out,No GLO draw between 16 Mar and 16 May 2020 (61-day gap),D,data,draw archive file listing; confirm against GLO notices
+E04,2020-03-26,,covid,State of emergency declared (COVID-19),B;D,verify,Royal Gazette
+E05,2022-06-02,,intervention,Digital lottery sales open in Pao Tang app for the 16 Jun 2022 draw,A;B;C,verify,GLO announcement
+E06,2022-06-16,,intervention,First draw with digital-lottery tickets,A;B;C,verify,GLO announcement
+E07,,,intervention,Digital quota expansions (dates and quantities),A;B,verify,GLO announcements (D5)
+E08,,,intervention,Three-digit product N3 (approval and launch dates),E,verify,Cabinet resolution and GLO
+E09,,,enforcement,Actions against overpriced resale platforms,B,verify,GLO and police announcements
+E10,2020-10-23,,confounder,Half-half co-payment scheme phase 1 opens in Pao Tang (later phases to be listed),C,verify,Ministry of Finance
+E11,2018-06-14,2018-07-15,confounder,FIFA World Cup 2018,B;C,known,FIFA
+E12,2021-06-11,2021-07-11,confounder,UEFA Euro 2020,B;C,known,UEFA
+E13,2022-11-20,2022-12-18,confounder,FIFA World Cup 2022,B;C,known,FIFA
+E14,2024-06-14,2024-07-14,confounder,UEFA Euro 2024,B;C,known,UEFA
+E15,2026-06-11,2026-07-19,confounder,FIFA World Cup 2026,B;C,known,FIFA
+E16,2015-09-01,,prize-structure,Three-digit prefix prizes added to the draw,A,data,draw archive documentation
+E17,2025-01-02,,calendar,Year-end draw moved from 30 Dec to 2 Jan (first instance),A,data,draw archive file listing

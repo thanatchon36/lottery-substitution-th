@@ -1,0 +1,8 @@
+77 requests, 77 still to fetch
+[1/77] D2a TH-10 failed: The request failed: Google returned a response with code 400
+[2/77] D2a TH-11 failed: The request failed: Google returned a response with code 400
+[3/77] D2a TH-12 failed: The request failed: Google returned a response with code 400
+[4/77] D2a TH-13 failed: The request failed: Google returned a response with code 400
+[5/77] D2a TH-14 failed: The request failed: Google returned a response with code 400
+[6/77] D2a TH-15 failed: The request failed: Google returned a response with code 400
+[7/77] D2a TH-16 failed: The request failed: Google returned a response with code 400

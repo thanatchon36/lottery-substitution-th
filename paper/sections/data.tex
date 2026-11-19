@@ -1,0 +1,87 @@
+\section{Data and measurement}\label{sec:data}
+
+\subsection{How Google Trends reports search}
+
+For a request, which may hold up to five terms, a region and a period, Google Trends draws a random sample of searches, computes each term's share of all searches in each period, and rescales the shares so that the largest term-period in the request equals 100. Values are rounded to integers, and values based on too few searches are reported as zero. Daily values are available only for periods of up to 269 days; longer periods are reported weekly or monthly. Four consequences follow. Values from different requests are on different scales. Values from the same request are on the same scale, so ratios within a request are meaningful. A term that is small relative to the largest term in its request is measured with few integer steps and many zeros. And two downloads of the same request a day apart return different samples, so averaging repeated downloads reduces noise \citep{eichenauer2022}. Google also notes changes in its data collection, two of which, at the start of 2016 and of 2022, fall inside the sample period (\cref{tab:events}).
+
+\subsection{Product groups and keywords}
+
+\Cref{tab:keywords} lists the seed terms for each product group. A group enters a request as a union query, which Google treats as the sum of searches for its terms. Seeds are extended with Google's related queries under a rule written before the outcome data are seen: a candidate term is added if its meaning refers unambiguously to the group's product, if it is non-zero in at least 80\% of pre-2022 months, and if it is not the name of a single site with a short life. Ambiguous terms, such as the bare word for lottery (\thw{หวย}), go to the draw-attention group $R$. Names of private resale platforms and gambling sites are used in robustness checks only and are stored hashed in the public replication files.
+
+\begin{table}[t]
+\centering
+\caption{Product groups and seed terms}
+\label{tab:keywords}
+\small
+\renewcommand{\arraystretch}{1.3}
+\begin{tabularx}{\textwidth}{@{}l>{\raggedright\arraybackslash}p{3.3cm}>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}p{3.4cm}@{}}
+\toprule
+Group & Product & Seed terms (English gloss) & Role \\
+\midrule
+$L$ & Legal digital lottery & \thw{สลากดิจิทัล} (digital lottery), \thw{สลากเป๋าตัง} (Pao Tang lottery), \thw{สลาก 80 บาท} (80-baht ticket) & Intervention, first stage \\
+$O$ & Private resale platforms & \thw{ลอตเตอรี่ออนไลน์} (online lottery resale); platform names (hashed) & Grey market \\
+$U$ & Underground lottery & \thw{หวยใต้ดิน} (underground lottery), \thw{แทงหวย} (bet on the lottery), \thw{เจ้ามือหวย} (lottery bookmaker), \thw{โพยหวย} (betting slip) & Primary outcome \\
+$F$ & Foreign and online numbers games & \thw{หวยลาว} (Lao), \thw{หวยฮานอย} (Hanoi), \thw{หวยมาเลย์} (Malaysian), \thw{หวยหุ้น} (stock-index), \thw{หวยยี่กี} (high-frequency) & Primary outcome \\
+$G$ & Other online gambling & \thw{สล็อต} (slots), \thw{บาคาร่า} (baccarat), \thw{เว็บพนัน} (gambling website), \thw{คาสิโนออนไลน์} (online casino); \thw{แทงบอล} (football betting) separately & Gateway outcome; comparator \\
+$R$ & Attention to the draw & \thw{ตรวจหวย} (check results), \thw{ผลสลาก} (lottery results), \thw{เลขเด็ด} (lucky numbers) & Draw-cycle control \\
+$C$ & Digital-diffusion control & \thw{เติมเกม} (game top-up), \thw{ดูหนังออนไลน์} (films online), \thw{สั่งอาหารออนไลน์} (order food online) & Comparator for gateway \\
+$P$ & Placebo & \thw{พยากรณ์อากาศ} (weather forecast), \thw{แปลภาษา} (translate) & Anchor, placebo \\
+\bottomrule
+\end{tabularx}
+\par\smallskip
+\begin{minipage}{\textwidth}\footnotesize
+\textit{Notes:} Full lists and the expansion rule are in \texttt{config/keywords.yaml}. Expansion uses related queries for 2015--2021 only and is frozen before post-2021 data are opened.
+\end{minipage}
+\end{table}
+
+\subsection{Request architecture}
+
+Each design requests data in the form that makes its comparison exact.
+
+\paragraph{Daily, one group per request (Design A).} Each group is requested alone, over windows of 240 days that start every 180 days, so consecutive windows overlap by 60 days. Requesting a group alone lets its own largest day define 100, which gives its ordinary days the most integer steps. The overlap is longer than any regular draw cycle, which implies the following.
+
+\begin{proposition}\label{prop:windows}
+If every draw cycle lies wholly inside at least one request window, and each cycle is read from one such window, then the window's normalisation constant is constant within the cycle and is absorbed by a draw-cycle fixed effect in any model in which search enters multiplicatively. No chaining of windows is needed.
+\end{proposition}
+\noindent The proposition follows from the multiplicative form of \cref{eq:search}. All \nCyclesA{} cycles from 2015 to 2026, other than the 61-day interval of 2020, satisfy the condition with the windows used here. Chaining windows into one long series, the usual approach \citep{eichenauer2022}, introduces an estimated scale factor at every seam; the within-cycle design avoids it entirely.
+
+\paragraph{Weekly, national (Design B).} The groups $U$, $F$, $G$ and $L$ are requested together with a placebo anchor in five-year windows that overlap by one year, so that ratios between groups are exact within each window and windows are chained through the anchor.
+
+\paragraph{Monthly, by province (Design C).} For each of the 77 provinces, one request holds $U{+}F$, $G$ and $C$ over the whole period, and a second holds $L$, $U{+}F$ and $R$. Within each request the three series share one normalisation, so their ratios are exact. Across provinces the scales differ, which province fixed effects absorb.
+
+Every request is downloaded twice, at least 24 hours apart, with the window shifted by one day so that Google draws a fresh sample. Pairs that come back identical are flagged and counted as one draw.\footnote{In earlier work with Thai search data a large share of repeated requests returned cached, identical samples. The one-day shift is intended to prevent this; the share of identical pairs is reported.} In total the plan requires \nRequests{} requests per draw.
+
+\subsection{Validation before estimation}
+
+A search measure is useful here only if it tracks its product. \Cref{tab:validation} lists six tests, all run on pre-2022 data, with pass thresholds fixed in the pre-analysis plan. The first three exploit features of the calendar that the measures must reproduce if they measure what they claim to. Each group should peak on its own product's draw days and respond much less to other products' draw days (V1). The day-of-week pattern of foreign numbers games should move when a foreign game changes its draw schedule (V2). Searches for the underground lottery and for the draw should collapse during the 2020 period without draws (V3). Placebo terms should not respond to any of this (V4). Repeated downloads should agree (V5). And province-level measures should rank provinces in the same order as surveys and police statistics (V6). A group that fails V1 or V4 cannot serve as a primary outcome.
+
+\begin{table}[t]
+\centering
+\caption{Validation scorecard (pre-2022 data only)}
+\label{tab:validation}
+\small
+\begin{tabularx}{\textwidth}{@{}l>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}p{5.2cm}@{}}
+\toprule
+Test & What the measure must show & Pass threshold \\
+\midrule
+V1 Calendar & Each group peaks on its own product's draw days, not on other products' draw days & $p<0.01$; own-draw response at least twice the cross-draw response \\
+V2 Schedule change & Day-of-week pattern of $F$ shifts at a documented change in a foreign draw schedule & Break at the change date, $p<0.01$ \\
+V3 Draw gap & $U$ and $R$ fall during 17 March -- 15 May 2020 & Fall of at least 30\% relative to trend \\
+V4 Placebo & $P$ shows no draw-day response and no break at the policy date & $p>0.10$ for both \\
+V5 Reliability & Two downloads of the same request agree & ICC $\ge 0.9$ monthly, $\ge 0.7$ daily \\
+V6 External & Province ranks agree with surveys and police statistics & Positive, significant rank correlation \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\subsection{Other data}
+
+The draw calendar (\cref{fig:calendar}) and the stringency of pandemic restrictions from the Oxford COVID-19 Government Response Tracker \citep{hale2021} are in the replication package. \Cref{tab:events} lists the events used by the designs and the status of each: \emph{data} for dates read from a dataset, \emph{known} for fixed public dates, and \emph{verify} for dates that are being confirmed against an official source. Province-level covariates (pre-2022 smartphone and internet use from the national ICT survey, take-up of the Half-half scheme, population, gross provincial product, poverty and police gambling statistics) are listed in the data checklist with their sources. Digital readiness $E_p$ is the first principal component of smartphone use, internet use and Half-half take-up before 2022, standardised to mean zero and unit variance.
+
+\begin{table}[t]
+\centering
+\caption{Events used by the designs}
+\label{tab:events}
+\small
+\input{tables/tab_events}
+\end{table}

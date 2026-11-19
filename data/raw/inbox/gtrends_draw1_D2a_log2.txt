@@ -1,0 +1,2 @@
+77 requests, 77 still to fetch
+[1/77] D2a TH-10 failed: The request failed: Google returned a response with code 400

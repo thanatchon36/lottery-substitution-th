@@ -1,0 +1,73 @@
+# Keyword protocol (version 1.0). Seed terms only: the expansion rule below adds
+# terms from Google's related queries, and the validation scorecard decides which
+# groups are admissible as outcomes. Brand names of private platforms and
+# gambling websites are kept out of this public file; they are stored hashed in
+# data/raw/inbox/brands_hashed.csv when supplied.
+
+expansion_rule:
+  source: "Google Trends related queries (top and rising), Thailand, 2015-2021 only"
+  accept_if:
+    - "meaning unambiguously refers to the group's product"
+    - "non-zero in at least 80% of pre-2022 months at national level"
+    - "not the name of a single website or app with a lifetime under two years"
+  ambiguous_terms_go_to: R
+  frozen_before_outcome_window: true
+
+groups:
+  L:
+    role: "legal digital lottery (the intervention)"
+    seeds:
+      - {th: "สลากดิจิทัล", en: "digital lottery"}
+      - {th: "ซื้อสลากดิจิทัล", en: "buy digital lottery"}
+      - {th: "สลากเป๋าตัง", en: "Pao Tang lottery"}
+      - {th: "ลอตเตอรี่เป๋าตัง", en: "Pao Tang lottery (loanword)"}
+      - {th: "สลาก 80 บาท", en: "80-baht lottery ticket"}
+  O:
+    role: "private resale platforms (grey market)"
+    seeds:
+      - {th: "ลอตเตอรี่ออนไลน์", en: "online lottery (resale)"}
+      - {th: "ซื้อลอตเตอรี่ออนไลน์", en: "buy lottery online (resale)"}
+    note: "platform brand names supplied privately and hashed"
+  U:
+    role: "underground lottery on official results (primary outcome)"
+    seeds:
+      - {th: "หวยใต้ดิน", en: "underground lottery"}
+      - {th: "แทงหวย", en: "bet on the lottery"}
+      - {th: "เจ้ามือหวย", en: "lottery bookmaker"}
+      - {th: "หวยบาทละ", en: "lottery at N baht per baht staked"}
+      - {th: "โพยหวย", en: "lottery betting slip"}
+  F:
+    role: "foreign and online numbers games (primary outcome)"
+    seeds:
+      - {th: "หวยลาว", en: "Lao lottery"}
+      - {th: "หวยฮานอย", en: "Hanoi lottery"}
+      - {th: "หวยมาเลย์", en: "Malaysian lottery"}
+      - {th: "หวยหุ้น", en: "stock-index lottery"}
+      - {th: "หวยยี่กี", en: "yi-ki (high-frequency) lottery"}
+  G:
+    role: "non-lottery online gambling (gateway outcome; comparator for P2)"
+    seeds:
+      - {th: "สล็อต", en: "slots"}
+      - {th: "บาคาร่า", en: "baccarat"}
+      - {th: "เว็บพนัน", en: "gambling website"}
+      - {th: "คาสิโนออนไลน์", en: "online casino"}
+    subgroup_fb:
+      - {th: "แทงบอล", en: "football betting"}
+    note: "football betting is reported separately and excluded from G in the primary tests"
+  R:
+    role: "attention to the draw (control for the draw cycle)"
+    seeds:
+      - {th: "ตรวจหวย", en: "check lottery results"}
+      - {th: "ผลสลาก", en: "lottery results"}
+      - {th: "เลขเด็ด", en: "lucky numbers"}
+  C:
+    role: "digital-diffusion control (comparator for P3)"
+    seeds:
+      - {th: "เติมเกม", en: "game top-up"}
+      - {th: "ดูหนังออนไลน์", en: "watch films online"}
+      - {th: "สั่งอาหารออนไลน์", en: "order food online"}
+  P:
+    role: "placebo and anchor terms"
+    seeds:
+      - {th: "พยากรณ์อากาศ", en: "weather forecast"}
+      - {th: "แปลภาษา", en: "translate"}

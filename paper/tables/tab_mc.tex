@@ -1,0 +1,23 @@
+\begin{table}[t]
+\centering
+\caption{Size, power and registered status of the primary statistics}
+\label{tab:mc}
+\small
+\begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}X c c c c c c l@{}}
+\toprule
+ & & \multicolumn{2}{c}{Size (true effect 0)} & \multicolumn{2}{c}{Power at effect} & MDE & \\
+\cmidrule(lr){3-4}\cmidrule(lr){5-6}
+Statistic & Design & no threat & main threat & 10\% & 15\% & (80\%) & Status \\
+\midrule
+$P1$, 5 searches/day & A & 6\% & -- & 0.38 & 0.73 & 17\% & primary \\
+$P1$, 25 searches/day & A & 6\% & -- & 0.83 & 0.98 & 10\% & primary \\
+$P1$, 100 searches/day & A & 6\% & 6\% & 0.96 & 1.00 & 8\% & primary \\
+$P1$ without trend terms & A & 5\% & 100\% & 1.00 & 1.00 & 4\% & secondary \\
+$P2$ within-province ratio & C & 7\% & 5\% & 1.00 & 1.00 & 4\% & primary \\
+$P2$ own-product only & C & 7\% & 89\% & -- & -- & -- & rejected \\
+$P3$ within-province ratio & C & -- & 11\% & 1.00 & 1.00 & 4\% & primary \\
+\bottomrule
+\end{tabularx}
+\par\smallskip
+\begin{minipage}{\textwidth}\footnotesize \textit{Notes:} Rejection rates at the 5\% level. Design A: quarter-clustered $t$ test; main threat is a profile drifting 4\% a year (100 searches/day). Design C: province-clustered $t$ test; main threat is a common digital trend correlated with readiness (S1); power computed under S1. Effects for Design C are per standard deviation of readiness. MDE: smallest effect detected with probability 0.8, interpolated. ``Status'' applies the registered rule (power at 15\% $\geq$ 0.60); it is recomputed after Stage 1 recalibration.\end{minipage}
+\end{table}

@@ -1,0 +1,81 @@
+\section{Simulation evidence}\label{sec:simulation}
+
+Before any outcome was downloaded, I simulated each design on data generated to look like what Google Trends would return. The simulations serve three purposes: to choose between specifications whose merits depend on the data-generating process, to set the registered decision rule on which designs are primary, and to report the power of each test so that a null result can be read for what it rules out. All simulations use the real draw calendar and the real layout of request windows; only the search volumes are simulated.
+
+\subsection{The simulator}
+
+Latent search volume is the product of a level that follows a random walk, a draw-cycle profile, day-of-week effects, an AR(1) disturbance, two level shifts at the dates of Google's data-collection changes, and, where relevant, the policy effect. Google Trends output is then produced as Google produces it (\cref{sec:data}): sampled searches are Poisson draws with mean equal to latent volume times a sampling rate; values are scaled so that the largest point in each request equals 100; they are rounded to integers; and, in the province simulations, counts below three are reported as zero. The sampling rate is expressed as the expected number of sampled searches on an ordinary day, which I vary from 5 to 400 because it is the parameter about which least is known before the data arrive. \Cref{tab:params} in \cref{app:params} lists every parameter and marks those that Stage 1 re-estimates.
+
+\subsection{Measurement: how much rounding costs}
+
+The first experiment asks how much information a term loses when it shares a request with a much larger term, as it would if each product group were requested next to a common anchor. The target is the pre-draw spike, the average of the profile coefficients for $k=-3,\dots,0$ estimated as in Design A. \Cref{fig:measurement} shows the result, and it is more reassuring than I expected. As the target's volume falls relative to the largest term in its request, the series loses resolution quickly: with 400 sampled searches a day it takes \DistinctMeasOne{} distinct values when requested alone and \DistinctMeasOnePct{} when it is one-hundredth of the anchor. But the estimated spike pools more than four thousand days, and the sampling noise in each day dithers the rounding, so the error barely moves until the target is about one-fiftieth of the anchor. Below that it rises sharply: at one-hundredth the root mean squared error is \RmseMeasOnePctHigh{} log points, \RmseRatioMeasOnePct{} times its value when the target is requested alone, and the estimate is biased toward zero. The registered design requests each group alone for daily data. The simulation shows this matters only for very small terms, but it costs nothing and removes the risk for groups whose volume is not yet known.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\textwidth]{figures/fig_measurement.pdf}
+\caption{Resolution lost when a small term shares a request with a large one}
+\label{fig:measurement}
+\par\smallskip
+\begin{minipage}{0.97\textwidth}\footnotesize
+\textit{Notes:} Simulated daily Google Trends values for a term with the draw-cycle profile of \cref{tab:params}, requested with an anchor whose volume is the reciprocal of the horizontal-axis value (1 = term requested alone). Panel (a): root mean squared error of the estimated pre-draw spike (average of the $k=-3,\dots,0$ coefficients), log scales. Panel (b): number of distinct values the simulated series takes. 120 replications per point.
+\end{minipage}
+\end{figure}
+
+\subsection{Design A: power, drift and the trend terms}
+
+\Cref{fig:designA} reports the within-cycle design. Panel (a) shows one simulated dataset in which the digital lottery lowers pre-draw search by 15\%: the estimated profiles before and after track the true ones (dashed), and the gap between them is confined to the four days before the draw. Panel (b) shows power. Even at 25 sampled searches a day the test detects a 10\% fall with probability \PowerAtenNeffTwentyFive{} and a 5\% fall with probability \PowerAfiveNeffTwentyFive; at 5 searches a day the corresponding figures are \PowerAtenNeffFive{} and \PowerAfiveNeffFive. With a profile half as pronounced as the baseline, power at a 10\% fall with 100 searches a day is \PowerAweakTen. The design is powerful because each cycle serves as its own control and there are \nPostCycles{} cycles after the policy.
+
+Panel (c) shows why the registered specification includes the trend terms $\phi_{jk}$ in \cref{eq:designA}. With a stable profile, the specification without them rejects a true null \SizeNaiveNull{} of the time and the specification with them \SizeTrendNull. When the pre-draw spike instead grows by 4\% a year for reasons unrelated to the policy, the specification without trend terms attributes the accumulated drift to the policy: its mean estimate is \BiasNaiveDrift{} log points and it rejects a true null \SizeNaiveDrift{} of the time. Drift can hide an effect as easily as invent one. With a true fall of 15\% (\TruthFifteen{} log points) and the same drift, the mean estimate without trend terms is \NaiveEstDriftEffect, while the specification with them returns \TrendEstDriftEffect. With the trend terms the rejection rate under the null is \SizeTrendDrift.
+
+The trend terms are not free. They roughly double the standard deviation of the estimate, from \SeNaiveHundred{} to \SeTrendHundred{} log points at 100 searches a day. Where volumes are high the cost is small: power at a 10\% fall goes from 1.00 to \PowerAtenNeffHundred. Where they are low it is large: at 5 searches a day, power at a 10\% fall drops from \PowerNaiveTenNeffFive{} to \PowerAtenNeffFive, although power at 15\% remains \PowerAfifteenNeffFive, above the registered threshold. The plan accepts this trade because a design that cannot distinguish a policy effect from a slow change in how people search is not informative at any power. Power also stops improving beyond about 100 sampled searches a day, because the day-to-day variation in interest itself, not Google's sampling, then sets the noise. Randomisation inference over placebo start dates, which some would use instead, rejects \SizeRiNull{} of true nulls without drift and \SizeRiDrift{} with it; it is reported alongside the cluster-robust $p$-value but is not the registered test. Clustering by quarter rather than by cycle makes little difference (\SizeTrendNullCycle{} with cycle clusters), and quarter clusters are kept as the more conservative choice.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\textwidth]{figures/fig_design_a.pdf}
+\caption{Design A: the within-cycle test}
+\label{fig:designA}
+\par\smallskip
+\begin{minipage}{0.97\textwidth}\footnotesize
+\textit{Notes:} Panel (a): one simulated dataset (100 sampled searches a day) with a 15\% fall in search on days $k=-3,\dots,0$ after June 2022; estimated profile coefficients before and after, with the true profiles dashed; shaded days enter $P1$. Panel (b): rejection rate of the registered test (trend terms, quarter clusters) at the 5\% level by size of the fall and sampled searches per day; dotted lines at 0.05 and 0.80. Panel (c): rejection rates when the true effect is zero, with a stable profile and with a profile whose amplitude grows 4\% a year (``drifting''); 100 searches a day. 300 replications per cell (150 for randomisation inference).
+\end{minipage}
+\end{figure}
+
+\subsection{Design C: why the comparison must be within provinces}
+
+The province design faces a different threat. Online activity of every kind grew faster in provinces that were more digitally ready, and gambling search grew with it. Scenario S1 builds this in: every product's search grows by 3\% a year per standard deviation of readiness, with no policy effect. A specification that compares illegal lottery search across provinces without a within-province comparison then rejects a true null \SizeDDSone{} of the time, against \SizeDDSzero{} without the trend (scenario S0). The registered specification, which models the share of illegal lottery products in a request that also contains other gambling, rejects \SizeDDDSone{} of the time under S1 and \SizeDDDSzero{} under S0; the wild score bootstrap gives \SizeBootSone{} and \SizeBootSzero. Panel (a) of \cref{fig:designC} shows the mechanism: the own-product coefficients drift upward across the whole period, while the within-province coefficients are flat before the policy and recover the true effect after it.
+
+The within-province comparison cannot remove a trend specific to illegal lottery products. In scenario S2, search for illegal lottery products in more digital provinces grows by an extra 1.5\% a year relative to other gambling. The registered test then rejects \SizeDDDStwo{} of true nulls, and panel (b) shows why the pre-period coefficients are the right diagnostic: the drift is visible in them well before 2022. This is the case for which the plan reports relative-magnitude bounds. With a 10\% effect and no lottery-specific trend, the median breakdown value of $\bar M$ is \BreakdownPtwoTen: the conclusion would survive post-policy violations up to that multiple of the largest pre-period change. Panel (c) shows power. With the median province contributing 60 sampled searches a month, the within-province test detects an effect of 10\% per standard deviation of readiness with probability \PowerCPtwoTen{} for $P2$ and \PowerCPthreeTen{} for $P3$; the minimum detectable effects at 80\% power are \MdeCPtwo{} and \MdeCPthree. One caution: under S1 the test of $P3$ rejects a true null \SizeCPthree{} of the time, somewhat above the nominal 5\%, so the plan reports its wild bootstrap $p$-value alongside and treats borderline $P3$ results with care.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\textwidth]{figures/fig_design_c.pdf}
+\caption{Design C: own-product and within-province comparisons}
+\label{fig:designC}
+\par\smallskip
+\begin{minipage}{0.97\textwidth}\footnotesize
+\textit{Notes:} Simulated monthly Trends data for 77 provinces, one request per province holding illegal lottery ($U{+}F$), other gambling ($G$) and the digital control ($C$). Panels (a) and (b): mean event-study coefficients on readiness across replications, with bands of $\pm 1.96$ standard deviations of the estimates; ``own-product'' is a Poisson model for $U{+}F$ alone with province and month effects; ``within-province ratio'' is the registered binomial model for $U{+}F$ relative to $G$. Scenario S1: all products grow 3\% a year faster per SD of readiness; S2 adds 1.5\% a year for illegal lottery products only. Panel (c): rejection rates of $P2$ (illegal lottery relative to other gambling) and $P3$ (other gambling relative to the digital control) at the 5\% level under S1. 150 replications per cell (60 for the event-study panels).
+\end{minipage}
+\end{figure}
+
+\subsection{Design B: the measurement change of January 2022}
+
+The national design is exposed to a problem that the other two are not. Google's note on a change in its data collection from 1 January 2022 means that every Thai series may have shifted five months before the policy, and the shift need not be the same for every term. \Cref{fig:designB} compares four synthetic DiD estimators under three scenarios: no break (B0), a break of the same size in every Thai series (B1), and a break that differs across Thai series (B2). A pool of foreign donors does not share the break and attributes it to the policy: against a true effect of $-0.10$ its bias is \BiasForeignBone{} log points under B1 and \BiasForeignBtwo{} under B2, and even without a break its root mean squared error is \RmseForeignBzero, because foreign series do not share the Thai shocks that move the treated series. A pool of Thai placebo and digital-control series shares both the break and those shocks; its bias is \BiasThaiBtwo{} under B2 and its root mean squared error \RmseThaiBtwo, the smallest of the four. Adding the foreign series to the Thai pool raises the error to \RmseAllBtwo. Restricting the pre-period to the five months after the break removes the break by construction but leaves little to estimate the weights from; its root mean squared error is \RmseShortBtwo. The interrupted time series on the treated series alone has a root mean squared error of \RmseItsBzero{} even without a break, because a persistent series cannot be extrapolated over four years.
+
+This changed the plan. The draft named all donors as the primary pool; the simulation favours Thai donors, and the registered pool is Thai donors, with the all-donor and foreign-donor pools as robustness checks. The ranking depends on an assumption that Stage 1 can check: that the treated series moves mainly with other Thai search and only partly with a regional lottery factor. If the pre-period fit of the Thai pool turns out to be poor, the plan's recalibration step re-runs this comparison with the estimated factor structure. Design B remains secondary to Designs A and C.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\textwidth]{figures/fig_design_b.pdf}
+\caption{Design B: synthetic DiD under a Thai-only measurement break}
+\label{fig:designB}
+\par\smallskip
+\begin{minipage}{0.97\textwidth}\footnotesize
+\textit{Notes:} Simulated weekly log search, 615 weeks; the treated series and eight Thai donors load on a Thai factor, foreign donors on a lottery factor and their own national factor. True effect $-0.10$ from week 390. B1: all Thai series shift by $-0.20$ at week 364; B2: each Thai series shifts by a draw from $N(-0.20, 0.10^2)$. 150 replications per cell. The interrupted time series is not shown; its errors are an order of magnitude larger (see text).
+\end{minipage}
+\end{figure}
+
+\subsection{What the simulations decided}
+
+\Cref{tab:mc} collects the size and power of each primary statistic and applies the registered rule. The simulations decided four features of the design before any outcome was seen: trend terms in Design A; the within-province ratio, rather than the own-product comparison, in Design C; single-group requests for daily data; and a Thai donor pool in Design B. They also give the minimum detectable effects against which a null result will be read. The parameters marked in \cref{tab:params} are guesses, and Stage 1 replaces them with estimates from pre-2022 data before the rule is applied for good.
+
+\input{tables/tab_mc}

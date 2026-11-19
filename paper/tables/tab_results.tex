@@ -1,0 +1,35 @@
+\begin{table}[t]
+\centering
+\caption{Estimates (all exploratory under the Stage 1 addendum)}
+\label{tab:results}
+\small
+\begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}X r r r@{}}
+\toprule
+ & Estimate & (SE) & $p$ \\
+\midrule
+\multicolumn{4}{@{}l}{\textit{Design A: change in the pre-draw profile ($k=-3,\dots,0$) after June 2022}} \\
+$P1$, underground lottery $U$ (registered specification) & 0.117 & (0.054) & 0.036 \\
+\quad randomisation $p$-value over 27 placebo dates & & & 0.82 \\
+$P1$, placebo-differenced ($U$ minus $P$) & 0.109 & (0.052) & 0.041 \\
+$P1$ without trend terms & $-$0.098 & (0.034) & 0.006 \\
+V4 break test: placebo $P$ & 0.008 & (0.012) & 0.505 \\
+Foreign numbers games $F$ & 0.096 & (0.030) & 0.002 \\
+Other online gambling $G$ & 0.009 & (0.021) & 0.668 \\
+Draw attention $R$ & 0.171 & (0.044) & $<$0.001 \\
+\midrule
+\multicolumn{4}{@{}l}{\textit{Weekly within-request ratios, 26 weeks either side (exploratory Design B)}} \\
+$\ln(U/P)$, after minus before & $-$0.229 & (0.269) & 0.394 \\
+$\ln(F/P)$, after minus before & $-$0.416 & (0.271) & 0.124 \\
+$\ln(G/P)$, after minus before & $-$0.263 & (0.218) & 0.228 \\
+\midrule
+\multicolumn{4}{@{}l}{\textit{Design D: log change during the 2020 period without draws}} \\
+underground $U$ & $-$0.272 & (0.142) & 0.055 \\
+foreign numbers $F$ & $-$0.262 & (0.113) & 0.021 \\
+online gambling $G$ & 0.301 & (0.062) & $<$0.001 \\
+draw attention $R$ & $-$1.125 & (0.395) & 0.004 \\
+placebo $P$ & $-$0.054 & (0.027) & 0.047 \\
+\bottomrule
+\end{tabularx}
+\par\smallskip
+\begin{minipage}{\textwidth}\footnotesize \textit{Notes:} Design A: conditional Poisson, draw-cycle fixed effects, day-of-week effects, profile dummies with linear trends (except where stated), 4247 days, 48 quarter clusters, $t$ with $G-1$ degrees of freedom. Weekly ratios: OLS of the log ratio on an after indicator, excluding the first four weeks, HAC (8 lags). Design D: as in \cref{tab:scorecard}. No estimate is a confirmatory test: power of $P1$ is below the registered threshold and $P2$, $P3$ could not be estimated (\cref{sec:stage1}).\end{minipage}
+\end{table}

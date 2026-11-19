@@ -1,0 +1,28 @@
+\section{Results}\label{sec:results}
+
+\Cref{tab:results} collects the estimates and \cref{fig:results} shows the main ones. All are exploratory.
+
+\paragraph{The placebo check.} Before any outcome was estimated, the placebo's own draw-cycle profile was tested for a break at June 2022, the second half of V4. There is none: the estimate is \VfourEst{} ($p=\VfourP$).
+
+\paragraph{The underground lottery's draw cycle.} In the registered specification, the underground lottery's pre-draw profile is \emph{higher} after June 2022 than its pre-2022 trend predicts. $P1$ is \PoneEst{} (standard error \PoneSe, cluster-robust $p=\PoneP$). Panel (a) of \cref{fig:results} shows the change spread across the cycle rather than concentrated before the draw. The placebo-differenced estimate is almost the same, \PoneDiffEst{} ($p=\PoneDiffP$), so the change is not a denominator effect.
+
+Three facts limit what the estimate shows. First, randomisation inference over \PoneNplacebo{} placebo start dates gives $p=\PoneRi$. Breaks of this size relative to a linear trend are common in the pre-period, which is what one expects when the trend itself is estimated from a noisy series. Second, the sign depends on the trend terms. Without them, $P1$ is \PoneNaiveEst{} ($p=\PoneNaiveP$): the spike did keep shrinking after 2022, but by less than its earlier trend implied. Across the \nSpecs{} specifications of the curve in panel (b), \SpecShareNeg{} of estimates are negative: all of those without trend terms and \SpecShareTrendNeg{} of those with them; \SpecShareSigNeg{} are significantly negative and \SpecShareSigPos{} significantly positive; and the estimates range from \SpecMin{} to \SpecMax. Third, the power calculation of \cref{sec:stage1} implies that only falls of more than about 20\% could have been detected reliably.
+
+The data are therefore not informative about whether the digital lottery shifted underground-lottery buying in the days before the draw. They do bound it: in no specification with trend terms does the 95\% interval admit a fall in pre-draw underground-lottery search, beyond its pre-2022 trend, of more than about \SpecMinPct.
+
+\paragraph{Other products.} Search for draw results rose relative to trend in the pre-draw days (\AREst, $p=\ARP$), consistent with new digital buyers checking results. Foreign numbers games show a similar rise (\AFEst, $p=\AFP$); online casinos show none (\AGEst, $p=\AGP$). Over the 26 weeks either side of June 2022, the within-request weekly ratios of underground lottery, foreign numbers games and online casinos to the placebo all fall (\WUEst, \WFEst{} and \WGEst{} log points), but none is distinguishable from zero ($p=\WUP$, \WFP, \WGP). Search for the digital lottery itself is too rare to serve as a first stage: in the weekly window its index averages \LPre{} before June 2022 and \LPost{} after, on a scale where the placebo's peak is 100. Buyers appear to go to the application directly rather than through Google.
+
+\paragraph{The 2020 period without draws.} Panel (c) shows the stock-out. Search for the underground lottery changed by \GapU{} and search for foreign numbers games by a similar \GapF, while search for online casinos changed by $+$\GapG{} and the placebo barely moved (\GapP). This is the opposite of prediction P5, which expected foreign numbers games to gain when the official draw stopped. One reading is that numbers games of all kinds, foreign ones included, belong in the same nest as the underground lottery and lost customers together, while casino games gained from lockdown. Another is that some foreign draws were also suspended in spring 2020; the foreign schedules needed to tell these apart (V2) could not be obtained.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\textwidth]{figures/fig_results.pdf}
+\caption{Exploratory estimates}
+\label{fig:results}
+\par\smallskip
+\begin{minipage}{0.97\textwidth}\footnotesize
+\textit{Notes:} Panel (a): change after June 2022 in each day's profile coefficient, $\theta_k$, for the underground lottery and the placebo, from the registered specification (trend terms, quarter clusters); 95\% intervals; shaded days enter $P1$. Panel (b): $P1$ across \nSpecs{} specifications (trend terms, clustering, primary window, sample start, placebo differencing), sorted, with 95\% intervals; the registered specification is marked. Panel (c): percentage change in search during 17 March -- 15 May 2020 relative to the window's trend, with 95\% intervals.
+\end{minipage}
+\end{figure}
+
+\input{tables/tab_results}

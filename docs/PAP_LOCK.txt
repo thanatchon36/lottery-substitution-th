@@ -1,0 +1,7 @@
+Pre-analysis plan lock
+date: 2026-11-16 (UTC)
+file: PAP.md
+data on disk at lock: data/raw/auto/draw_dates.csv (draw dates only), data/raw/auto/oxcgrt_tha_stringency.csv
+Google Trends outcome series downloaded at lock: none
+simulation results at lock: outputs/mc/ (design_a, design_a_ri, design_b, design_c, design_c_eventstudy, measurement)
+sha256: 7d912d188f594c1232202b57f45fed4dbefd0293e7748d4e1891a525ad89a544

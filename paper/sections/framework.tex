@@ -1,0 +1,94 @@
+\section{A framework for substitution}\label{sec:framework}
+
+The framework does two jobs. It derives which comparisons between products identify substitution, and it states what a search-based design can recover when only part of the search for a product is made with intent to buy.
+
+\subsection{Choice among gambling products}
+
+In each draw cycle a consumer $i$ chooses one of five options: the legal lottery $L$, the underground lottery $U$, foreign and online numbers games $F$, other online gambling $G$, or not gambling, $0$. Utility takes the nested logit form \citep{mcfadden1978,berry1994}
+\begin{equation}\label{eq:utility}
+u_{ij} = V_{ij} + \zeta_{i g(j)} + (1-\sigma)\,\varepsilon_{ij}, \qquad V_{ij} = \delta_j - \alpha p_{ij} - \kappa_{ij},
+\end{equation}
+where $p_{ij}$ is the price, $\kappa_{ij}$ is the cost of access, $\varepsilon_{ij}$ is type-I extreme value, and $\zeta_{ig}$ is a nest-level taste shock such that $\sigma \in [0,1)$ measures how much more alike the products within a nest are. The two products that settle on the official draw, $L$ and $U$, form one nest, $N=\{L,U\}$; each other option is its own nest. The nesting encodes the institutional fact in \cref{sec:background}: $L$ and $U$ are bets on the same event, on the same day.
+
+With market shares $s_j$ and the within-nest share $s_{L|N} = s_L/(s_L+s_U)$, the standard nested logit derivatives \citep{train2009} give, for a change in the value of the legal lottery,
+\begin{equation}\label{eq:derivs}
+\frac{\partial \ln s_U}{\partial V_L} = -\Bigl(s_L + \frac{\sigma}{1-\sigma}\, s_{L|N}\Bigr), \qquad
+\frac{\partial \ln s_j}{\partial V_L} = -s_L \quad \text{for } j \in \{F, G, 0\}.
+\end{equation}
+Every outside product loses the same proportion of its customers; the underground lottery loses more, by $\frac{\sigma}{1-\sigma}s_{L|N}$. It follows that
+\begin{equation}\label{eq:ratios}
+\frac{\partial \ln (s_U/s_G)}{\partial V_L} = -\frac{\sigma}{1-\sigma}\, s_{L|N} \le 0,
+\qquad
+\frac{\partial \ln (s_F/s_G)}{\partial V_L} = 0 .
+\end{equation}
+Ratios between products remove the term common to all of them, which is also the term that a search measure cannot separate from changes in overall search activity. Every design in \cref{sec:strategy} is built on ratios of this kind.
+
+\subsection{The digital lottery: access, rationing and a gateway}
+
+The digital channel offers tickets at face value to consumers who can use it. Let $\pi$ be the share of consumers with digital access and $q\in[0,1]$ the share of them who obtain a ticket when tickets are rationed. For those consumers the value of the legal lottery rises by $\Delta V_L = \alpha m - \kappa^D$, where $m$ is the retail markup that the channel removes and $\kappa^D$ the cost of using the app. To first order the aggregate effect on the ratio of underground lottery to other gambling is
+\begin{equation}\label{eq:aggregate}
+\Delta \ln(s_U/s_G) \approx -\,\pi\, q\, \frac{\sigma}{1-\sigma}\, s_{L|N}\,(\alpha m - \kappa^D).
+\end{equation}
+
+A second channel works in the opposite direction for some products. Consumers who learn to pay for gambling through a phone face lower access costs for every online product. Write this as a fall $\gamma$ in $\kappa_{iF}$ and $\kappa_{iG}$ for consumers whose digital use the lottery induced. It raises $\ln s_F$ and $\ln s_G$, and therefore also lowers $\ln(s_U/s_G)$. The ratio of $U$ to $G$ alone cannot tell the two channels apart. A third series that measures digital activity unrelated to gambling, $C$, can: the gateway channel moves $G$ relative to $C$, and substitution does not.
+
+\begin{figure}[t]
+\centering
+\begin{tikzpicture}[
+  font=\small,
+  prod/.style={draw, rounded corners=2pt, minimum width=20mm, minimum height=8mm, align=center, fill=white},
+  arr/.style={-{Stealth[length=2.2mm]}, thick},
+  lab/.style={font=\footnotesize, align=center}
+]
+\node[prod] (L) at (0,0) {$L$\\[-1pt]\footnotesize legal lottery};
+\node[prod] (U) at (4.8,0) {$U$\\[-1pt]\footnotesize underground};
+\node[prod] (F) at (8.4,0) {$F$\\[-1pt]\footnotesize foreign/online numbers};
+\node[prod] (G) at (12.4,0) {$G$\\[-1pt]\footnotesize online gambling};
+\node[prod] (C) at (12.4,-3.2) {$C$\\[-1pt]\footnotesize digital control};
+\node[prod] (D) at (0,-3.2) {digital channel\\[-1pt]\footnotesize price 80, access $\kappa^D$, quota $q$};
+\begin{pgfonlayer}{background}
+\node[draw, dashed, rounded corners=4pt, inner xsep=6pt, inner ysep=15pt, fill=blue!4, fit=(L)(U)] (N) {};
+\end{pgfonlayer}
+\node[lab, anchor=south] at (N.north) {nest $N$: settled on the official draw};
+\draw[arr, red!70!black] (L) -- node[lab, below=2pt] {strong\\substitution} (U);
+\draw[arr, blue!60!black] (D) -- node[lab, left] {raises $V_L$ for\\ a share $\pi q$} (N.south -| L);
+\draw[arr, orange!80!black, dashed] (D.east) -- (F.south west);
+\draw[arr, orange!80!black, dashed] (D.east) -- (G.south west);
+\node[lab, text=orange!60!black, anchor=west] at (2.4,-3.55) {gateway: lowers the access cost of online products ($\gamma$)};
+\draw[arr, black!60, densely dotted] (C) -- node[lab, right] {shares digital\\ diffusion, not\\ gambling} (G);
+\end{tikzpicture}
+\caption{Substitution and gateway channels}
+\label{fig:framework}
+\par\smallskip
+\begin{minipage}{0.97\textwidth}\footnotesize
+\textit{Notes:} Products settled on the official draw form one nest, so the legal lottery is a closer substitute for the underground lottery than for any other product. The digital channel raises the value of the legal lottery for consumers with access who obtain a ticket. If it also lowers the cost of paying for online gambling, it raises demand for $F$ and $G$; the digital-control series $C$ shares the general spread of online activity but not the gambling-specific part.
+\end{minipage}
+\end{figure}
+
+\subsection{What search reveals}
+
+Let total search for product $j$ on day $k$ of a draw cycle $c$ be the sum of searches made with intent to buy and searches made for other reasons, such as checking results or reading news:
+\begin{equation}\label{eq:search}
+S_{jck} = A_{jc}\,\bigl(b_{jk}\,T_{jc} + I_{jc}\bigr),
+\end{equation}
+where $T_{jc}$ is proportional to the number of buyers, $b_{jk}$ is the timing of transactional search within the cycle, $I_{jc}$ is other search, and $A_{jc}$ absorbs everything that scales a cycle's search up or down, including Google's normalisation. Let $w_{jk} = b_{jk}T_{jc}/(b_{jk}T_{jc}+I_{jc})$ be the transactional share of search on day $k$.
+
+\begin{proposition}\label{prop:shape}
+Suppose a policy lowers $T_{Uc}$ by a proportion $\Delta$ and $I_{Uc}$ by $\rho\Delta$ with $\rho\in[0,1]$. Then, to first order, the log ratio of search on day $k$ to search on a reference day $r$ of the same cycle changes by
+\begin{equation}
+\theta_k \approx -(1-\rho)\,(w_{Uk}-w_{Ur})\,\Delta .
+\end{equation}
+\end{proposition}
+\noindent The proof is in \cref{app:proofs}. Because buying is concentrated in the days before a draw, $w_{Uk} > w_{Ur}$ there, and a fall in buyers shows up as a fall in pre-draw search relative to the rest of the cycle. The within-cycle comparison is attenuated: it recovers $(1-\rho)(w_{Uk}-w_{Ur})\Delta$ rather than $\Delta$, and it recovers nothing if other search falls in the same proportion as buying. It therefore identifies the sign of $\Delta$, and gives a lower bound on its size, under the assumption that searches made away from the draw do not respond more than searches made before it.
+
+\subsection{Predictions}
+
+The framework gives five predictions, which map one for one onto the hypotheses registered in \cref{sec:prereg}.
+
+\begin{enumerate}[label=\textbf{P\arabic*.}, leftmargin=2.2em]
+\item \textbf{Timing.} After digital sales begin, underground-lottery search falls in the days before each draw relative to the rest of the cycle (\cref{prop:shape}).
+\item \textbf{Dose.} The fall is larger in cycles with a larger digital quota, as long as tickets are rationed ($q<1$ in \cref{eq:aggregate}).
+\item \textbf{Exposure.} The ratio of underground and foreign numbers games to other gambling falls more where more consumers had digital access before the policy ($\pi$ in \cref{eq:aggregate}).
+\item \textbf{Gateway.} If the gateway channel operates, other online gambling rises relative to the digital control, and more so where digital access was higher.
+\item \textbf{Closeness.} When the official draw is suspended, the whole nest $N$ is unavailable. Its customers divert to $F$, $G$ and not gambling, and if numbers games are closer substitutes for the underground lottery than casino games are, $F$ gains relative to $G$.
+\end{enumerate}
