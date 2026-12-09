@@ -8,7 +8,7 @@
 <a href="docs/sources.md"><img src="https://img.shields.io/badge/data-Google%20Trends-b0560f?style=flat-square&labelColor=0b1020" alt="Data: Google Trends"></a>
 <a href="#status"><img src="https://img.shields.io/badge/estimates-exploratory-b0560f?style=flat-square&labelColor=0b1020" alt="Estimates: exploratory"></a>
 <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT%20%2B%20CC%20BY%204.0-ffe8a3?style=flat-square&labelColor=0b1020" alt="License MIT + CC BY 4.0"></a>
-<a href="https://zenodo.org/badge/latestdoi/1463675150"><img src="https://zenodo.org/badge/1463675150.svg" alt="DOI"></a>
+<a href="https://doi.org/10.5281/zenodo.25012057"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.25012057.svg" alt="DOI 10.5281/zenodo.25012057"></a>
 <a href="https://huggingface.co/datasets/thanatchon36/lottery-substitution-th"><img src="https://img.shields.io/badge/%F0%9F%A4%97%20dataset-lottery--substitution--th-f5a623?style=flat-square&labelColor=0b1020" alt="Hugging Face dataset"></a>
 </p>
 
@@ -107,4 +107,4 @@ Outcome data are read only through `lotsub.data.load_trends`. That loader expose
 Research design, code, data collection and drafting were carried out with the assistance of Claude (Anthropic). The author is responsible for all content. References were compiled without database access and must be checked before submission (`docs/refs_verify.md`).
 
 ## Citation
-See [`CITATION.cff`](CITATION.cff); each release is archived on Zenodo (DOI badge above). License: code MIT, paper CC BY 4.0.
+See [`CITATION.cff`](CITATION.cff); each release is archived on Zenodo, DOI [10.5281/zenodo.25012057](https://doi.org/10.5281/zenodo.25012057) (all versions). License: code MIT, paper CC BY 4.0.
