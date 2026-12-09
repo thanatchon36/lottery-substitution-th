@@ -67,7 +67,7 @@ def main():
   <h1>{TITLE}</h1>
   <p class="subtitle">{SUB}</p>
   <p class="byline">Thanatchon Chongmankhong · <a href="{REPO}">github.com/thanatchon36/lottery-substitution-th</a></p>
-  <p class="meta"><b>November 2026 (version 2.0)</b> · lottery, illegal gambling, substitution, Google Trends, pre-registration, Thailand</p>
+  <p class="meta"><b>December 2026 (version 2.0)</b> · lottery, illegal gambling, substitution, Google Trends, pre-registration, Thailand</p>
   <ul class="actions"><li><a href="paper.pdf">Download PDF</a></li><li><a href="{REPO}">Code and replication</a></li><li><a href="{REPO}/blob/main/PAP.md">Pre-analysis plan</a></li></ul>
 </header>
 <section class="abstract" aria-label="Abstract">

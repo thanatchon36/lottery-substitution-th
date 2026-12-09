@@ -38,7 +38,7 @@ In June 2022 Thailand began selling government lottery tickets at their 80-baht 
 
 ## Research: *Where Does the Demand Go?*
 
-The working paper by Thanatchon Chongmankhong (November 2026, version 2.0) is in [`paper/`](paper/): a PDF in [`paper/main.pdf`](paper/main.pdf) and its LaTeX source in [`paper/main.tex`](paper/main.tex) (XeLaTeX, arXiv style). The web reader at <https://thanatchon36.github.io/lottery-substitution-th/paper/> is built from the same source by `python3 scripts/build_web.py` into `docs/paper/`.
+The working paper by Thanatchon Chongmankhong (December 2026, version 2.0) is in [`paper/`](paper/): a PDF in [`paper/main.pdf`](paper/main.pdf) and its LaTeX source in [`paper/main.tex`](paper/main.tex) (XeLaTeX, arXiv style). The web reader at <https://thanatchon36.github.io/lottery-substitution-th/paper/> is built from the same source by `python3 scripts/build_web.py` into `docs/paper/`.
 
 - Dataset on Hugging Face: [`thanatchon36/lottery-substitution-th`](https://huggingface.co/datasets/thanatchon36/lottery-substitution-th), with the daily and weekly search series, Stage 1 and Stage 2 outputs, Monte Carlo results and the round-1 raw files. There is no model card: every estimator is re-run from the data
 - Tables: [`paper/tables/`](paper/tables/) · Figures: [`paper/figures/`](paper/figures/)
